@@ -34,8 +34,9 @@ _VERSEMENT = re.compile(
     r"|\bsend .{0,20}(?:money|\d+)|\bpay .{0,20}(?:fee|\d+|now)"
 )
 _SECRET = (
-    r"(?:code(?! promo| postal| de la route)|mot de passe|\bpin\b|carte bancaire|numero de (?:votre |la )?carte"
-    r"|numero carte|\brib\b|password|verification code|الكود|كود|كلمه السر|الرمز|رقم البطاقه|بطاقتك البنكيه)"
+    r"(?:code(?! promo| postal| de la route)|mot de passe|\bpin\b|carte bancaire"
+    r"|numero de (?:votre |la )?carte|numero carte|\brib\b|password|verification code"
+    r"|الكود|كود|كلمه السر|الرمز|رقم البطاقه|بطاقتك البنكيه)"
 )
 _DEMANDE = (
     r"(?:\benvoye[rz]|\benvoie|\bdonne[rz]?\b|\bcommunique[rz]|\bconfirme[rz]|\brepondez|\bsaisissez"
