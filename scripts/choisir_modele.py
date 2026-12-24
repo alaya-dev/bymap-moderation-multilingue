@@ -46,7 +46,7 @@ def main() -> None:
     try:
         from fastembed import TextEmbedding
 
-        vecteurs = np.array(list(TextEmbedding(EMBEDDINGS).embed(train["texte"].tolist())))
+        vecteurs = np.array(list(TextEmbedding(EMBEDDINGS, threads=4).embed(train["texte"].tolist())))
         vecteurs /= np.linalg.norm(vecteurs, axis=1, keepdims=True)
         for c in VALEURS_C:
             resultats.append(

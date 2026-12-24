@@ -1,12 +1,16 @@
 """Lecture du texte d'une image avec Tesseract (arabe, français, anglais)."""
 
 import io
+import os
 from dataclasses import dataclass
 
 import pytesseract
 from PIL import Image, ImageOps, UnidentifiedImageError
 
 from moderation.config import PIXELS_MAX
+
+# Un fil par lecture : même résultat, et plusieurs requêtes ne se disputent plus les cœurs.
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")
 
 LANGUES = "ara+fra+eng"
 FORMATS = {"PNG", "JPEG", "WEBP"}
