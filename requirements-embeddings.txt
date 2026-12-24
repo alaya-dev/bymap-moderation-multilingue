@@ -1,0 +1,2 @@
+# Seulement pour refaire la comparaison de modèles avec des embeddings.
+fastembed==0.10.0

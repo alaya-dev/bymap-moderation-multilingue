@@ -1,0 +1,14 @@
+# Sujet et notes personnelles : jamais publiés
+Test-PFE-ByMap-IA-01.pdf
+A_VALIDER.md
+NOTES_ENTRETIEN.md
+
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.claude/
+modeles/
