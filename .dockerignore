@@ -1,0 +1,9 @@
+.git
+.venv
+.cache
+modeles
+reports
+tests
+docs
+*.pdf
+*.md
