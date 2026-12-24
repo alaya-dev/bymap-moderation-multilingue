@@ -1,0 +1,66 @@
+[
+  {
+    "modele": "TF-IDF caracteres, C=10",
+    "f1_macro": 0.8133,
+    "ecart_type_plis": 0.0367,
+    "f1_francais": 0.7948,
+    "f1_arabe": 0.8117,
+    "f1_arabizi": 0.8127
+  },
+  {
+    "modele": "TF-IDF mots_et_caracteres, C=10",
+    "f1_macro": 0.813,
+    "ecart_type_plis": 0.0383,
+    "f1_francais": 0.8294,
+    "f1_arabe": 0.7699,
+    "f1_arabizi": 0.8175
+  },
+  {
+    "modele": "TF-IDF mots_et_caracteres, C=1",
+    "f1_macro": 0.8017,
+    "ecart_type_plis": 0.0525,
+    "f1_francais": 0.8006,
+    "f1_arabe": 0.7705,
+    "f1_arabizi": 0.8115
+  },
+  {
+    "modele": "TF-IDF caracteres, C=1",
+    "f1_macro": 0.787,
+    "ecart_type_plis": 0.0424,
+    "f1_francais": 0.7656,
+    "f1_arabe": 0.7895,
+    "f1_arabizi": 0.7831
+  },
+  {
+    "modele": "Embeddings MiniLM, C=10",
+    "f1_macro": 0.7474,
+    "ecart_type_plis": 0.031,
+    "f1_francais": 0.8053,
+    "f1_arabe": 0.7444,
+    "f1_arabizi": 0.6648
+  },
+  {
+    "modele": "Embeddings MiniLM, C=1",
+    "f1_macro": 0.7338,
+    "ecart_type_plis": 0.0543,
+    "f1_francais": 0.8333,
+    "f1_arabe": 0.7139,
+    "f1_arabizi": 0.6265
+  },
+  {
+    "modele": "TF-IDF mots, C=10",
+    "f1_macro": 0.7328,
+    "ecart_type_plis": 0.0537,
+    "f1_francais": 0.7498,
+    "f1_arabe": 0.7114,
+    "f1_arabizi": 0.7335
+  },
+  {
+    "modele": "TF-IDF mots, C=1",
+    "f1_macro": 0.7255,
+    "ecart_type_plis": 0.0561,
+    "f1_francais": 0.7447,
+    "f1_arabe": 0.6886,
+    "f1_arabizi": 0.7336
+  }
+]

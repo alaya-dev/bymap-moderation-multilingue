@@ -1,0 +1,132 @@
+{
+  "choisi": {
+    "seuil": 0.55,
+    "couverture_auto": 0.5355,
+    "erreur_auto": 0.0578,
+    "arnaques_publiees": 0,
+    "legitimes_bloques": 11,
+    "cout_par_texte": 0.3434
+  },
+  "courbe": [
+    {
+      "seuil": 0.25,
+      "couverture_auto": 1.0,
+      "erreur_auto": 0.173,
+      "arnaques_publiees": 8,
+      "legitimes_bloques": 34,
+      "cout_par_texte": 0.4791
+    },
+    {
+      "seuil": 0.3,
+      "couverture_auto": 0.9982,
+      "erreur_auto": 0.1715,
+      "arnaques_publiees": 7,
+      "legitimes_bloques": 34,
+      "cout_par_texte": 0.4709
+    },
+    {
+      "seuil": 0.35,
+      "couverture_auto": 0.9545,
+      "erreur_auto": 0.1546,
+      "arnaques_publiees": 6,
+      "legitimes_bloques": 31,
+      "cout_par_texte": 0.4399
+    },
+    {
+      "seuil": 0.4,
+      "couverture_auto": 0.8543,
+      "erreur_auto": 0.1237,
+      "arnaques_publiees": 4,
+      "legitimes_bloques": 24,
+      "cout_par_texte": 0.3825
+    },
+    {
+      "seuil": 0.45,
+      "couverture_auto": 0.714,
+      "erreur_auto": 0.1046,
+      "arnaques_publiees": 3,
+      "legitimes_bloques": 18,
+      "cout_par_texte": 0.3707
+    },
+    {
+      "seuil": 0.5,
+      "couverture_auto": 0.6248,
+      "erreur_auto": 0.0816,
+      "arnaques_publiees": 3,
+      "legitimes_bloques": 14,
+      "cout_par_texte": 0.3625
+    },
+    {
+      "seuil": 0.55,
+      "couverture_auto": 0.5355,
+      "erreur_auto": 0.0578,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 11,
+      "cout_par_texte": 0.3434
+    },
+    {
+      "seuil": 0.6,
+      "couverture_auto": 0.4463,
+      "erreur_auto": 0.0408,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 9,
+      "cout_par_texte": 0.3607
+    },
+    {
+      "seuil": 0.65,
+      "couverture_auto": 0.357,
+      "erreur_auto": 0.0357,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 7,
+      "cout_par_texte": 0.3852
+    },
+    {
+      "seuil": 0.7,
+      "couverture_auto": 0.2951,
+      "erreur_auto": 0.0185,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 3,
+      "cout_par_texte": 0.3798
+    },
+    {
+      "seuil": 0.75,
+      "couverture_auto": 0.2313,
+      "erreur_auto": 0.0157,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 2,
+      "cout_par_texte": 0.4026
+    },
+    {
+      "seuil": 0.8,
+      "couverture_auto": 0.184,
+      "erreur_auto": 0.0099,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 1,
+      "cout_par_texte": 0.4171
+    },
+    {
+      "seuil": 0.85,
+      "couverture_auto": 0.1548,
+      "erreur_auto": 0.0,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 0,
+      "cout_par_texte": 0.4226
+    },
+    {
+      "seuil": 0.9,
+      "couverture_auto": 0.1311,
+      "erreur_auto": 0.0,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 0,
+      "cout_par_texte": 0.4344
+    },
+    {
+      "seuil": 0.95,
+      "couverture_auto": 0.1184,
+      "erreur_auto": 0.0,
+      "arnaques_publiees": 0,
+      "legitimes_bloques": 0,
+      "cout_par_texte": 0.4408
+    }
+  ]
+}

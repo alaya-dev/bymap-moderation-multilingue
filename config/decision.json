@@ -1,0 +1,8 @@
+{
+  "seuil": 0.55,
+  "scores_regles": {
+    "telephone_et_versement": 0.9565,
+    "demande_de_secret": 0.9714,
+    "lien_et_appat": 0.9167
+  }
+}
