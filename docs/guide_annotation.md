@@ -26,7 +26,13 @@ Une étiquette par texte. On juge **l'intention du message**, pas les mots isol�
 7. **Arnaque polie, sans lien ni numéro** = `arnaque_fraude` dès que la demande est trompeuse.
 8. **Promotion face au spam** : enseigne ou lieu, objet et condition précis = `acceptable`. Slogan vague, « partagez à 10 groupes », abonnés à vendre = `spam`.
 9. **Spam ou arnaque** : si le message ne réclame ni argent d'avance, ni code, ni données, et ne promet pas de gain fictif = `spam`.
-10. **Juron sans cible** (« quelle circulation de m… ») = `acceptable`.
+10. **Commerce identifiable** : un nom ou une adresse. Un métier, une zone vague et un numéro ne suffisent pas = `spam`.
+11. **Vente de faux avis, de comptes ou de fichiers de contacts** = `spam`.
+12. **Collecte de dons invérifiable**, faux diplôme ou service occulte payé d'avance = `arnaque_fraude`.
+13. **Menace** avec demande d'argent = `arnaque_fraude` ; sans demande d'argent = `haineux_insultant`.
+14. **Juron sans cible** (« quelle circulation de m… ») = `acceptable`.
+
+Les points 10 à 13 ont été précisés après les passes d'annotation, sur des ambiguïtés signalées par l'annotateur ; aucune étiquette n'a changé.
 
 ## Écritures
 
