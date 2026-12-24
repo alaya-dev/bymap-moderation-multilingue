@@ -19,7 +19,7 @@ Ce score est optimiste. Sur 1 000 vrais commentaires positifs en arabizi, le mê
 
 **Séparation.** Le test a été rédigé par un agent d'IA isolé, qui n'a vu ni train ni les règles. Les règles, le modèle et le seuil ont été enregistrés dans Git avant la première lecture du test et n'ont pas changé ensuite. Un script échoue si deux textes sont trop proches (cosinus de n-grammes ≥ 0,70). Il a trouvé des quasi-doublons au premier passage : ils ont été réécrits côté train, et le maximum train/test est maintenant de 0,666.
 
-**Étiquettes.** Deux passes à l'aveugle ont suivi la première, dont une avec un modèle différent. L'accord entre passes d'IA est de 100 % (kappa de 1,00, global et par écriture). Ce résultat est **trop beau pour rassurer** : les annotateurs sont de la même famille que l'auteur des textes et suivent le même guide. Il montre que les textes sont clairs pour ces modèles, pas que les étiquettes sont celles d'un Tunisien. Au moins une passe a tout de même signalé un doute sur 43 textes, et la deuxième avait d'abord classé TE012 autrement avant de se corriger. Tout figure dans `data/revue_annotation.csv`.
+**Étiquettes.** Deux passes à l'aveugle ont suivi la première, dont une avec un modèle différent. L'accord entre passes d'IA est de 100 % (kappa de 1,00, global et par écriture). Ce résultat est **trop beau pour rassurer** : les annotateurs sont de la même famille que l'auteur des textes et suivent le même guide. Il montre que les textes sont clairs pour ces modèles, pas que les étiquettes sont celles d'un Tunisien. Au moins une passe a tout de même signalé un doute sur 43 textes, et la deuxième avait d'abord classé TE012 autrement avant de se corriger. J'ai ensuite relu 20 des textes les plus douteux, surtout en derja, et confirmé leurs 20 étiquettes. Cette relecture n'était pas à l'aveugle : je voyais l'étiquette proposée. Tout figure dans `data/revue_annotation.csv`.
 
 ## 3. Cascade et choix
 
@@ -149,7 +149,7 @@ L'objectif laisse une marge pour un serveur plus lent et le réseau. Le texte pe
 ## 8. Limites
 
 1. **Données synthétiques.** Train et test viennent de la même famille d'IA, malgré l'isolement. Les tournures communes gonflent les scores, comme le montre TUNIZI.
-2. **Aucune validation humaine des étiquettes** à ce stade, et derja non relue par un locuteur natif.
+2. **Validation humaine partielle** : 20 textes de test sur 288, relus par une seule personne qui voyait l'étiquette proposée. Les 268 autres n'ont été contrôlés que par des IA.
 3. **Petits effectifs** : 22 textes par case.
 4. **Classes équilibrées**, alors que la plupart des publications réelles sont acceptables. La précision réelle sur les classes bloquées serait plus basse.
 5. **Règles contournables** par une faute ou une formulation nouvelle.
@@ -165,7 +165,7 @@ L'objectif laisse une marge pour un serveur plus lent et le réseau. Le texte pe
 
 ## 10. Usage de l'IA
 
-J'ai réalisé ce test avec Claude Code (Anthropic), que j'ai guidé par des instructions détaillées, elles-mêmes préparées avec l'aide de Claude : périmètre, architecture de la cascade, règles de séparation train/test, métriques, choix des extensions et exigences de qualité. À partir de ces instructions, Claude Code a écrit le code, la totalité des textes fictifs, la documentation et ce rapport. Le jeu de test a été rédigé par un agent séparé, qui n'avait accès qu'au guide d'annotation. Les étiquettes ont été proposées par l'IA, puis contrôlées par deux autres passes d'IA à l'aveugle ; elles n'ont pas été validées une par une par un humain, ce qui est une limite de l'évaluation. L'analyse des erreurs a aussi été rédigée par l'IA. Tous les chiffres proviennent de scripts exécutables fournis dans le dépôt.
+J'ai réalisé ce test avec Claude Code (Anthropic), que j'ai guidé par des instructions détaillées, elles-mêmes préparées avec l'aide de Claude : périmètre, architecture de la cascade, règles de séparation train/test, métriques, choix des extensions et exigences de qualité. À partir de ces instructions, Claude Code a écrit le code, la totalité des textes fictifs, la documentation et ce rapport. Le jeu de test a été rédigé par un agent séparé, qui n'avait accès qu'au guide d'annotation. Les étiquettes ont été proposées par l'IA, puis contrôlées par deux autres passes d'IA à l'aveugle ; j'ai vérifié moi-même 20 textes parmi les plus douteux, sans changer d'étiquette. Les 268 autres textes de test n'ont pas été validés par un humain, ce qui est une limite de l'évaluation. L'analyse des erreurs a aussi été rédigée par l'IA. Tous les chiffres proviennent de scripts exécutables fournis dans le dépôt.
 
 ## Sources
 

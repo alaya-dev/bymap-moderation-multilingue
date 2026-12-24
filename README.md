@@ -136,4 +136,4 @@ tests/                   pytest
 
 ## Limites
 
-Données synthétiques, étiquettes non validées une par une par un humain, 22 textes par case (intervalles larges), modèle peu sensible à l'ironie et au contexte, OCR capable de sauter des lignes avec une confiance élevée. Détails et usage de l'IA dans le [rapport](docs/rapport.md).
+Données synthétiques, étiquettes validées par un humain pour 20 textes de test sur 288 seulement, 22 textes par case (intervalles larges), modèle peu sensible à l'ironie et au contexte, OCR capable de sauter des lignes avec une confiance élevée. Détails et usage de l'IA dans le [rapport](docs/rapport.md).

@@ -21,4 +21,4 @@ Ce n'est **pas** un accord entre annotateurs humains.
 
 Textes sur lesquels au moins une passe a signalé un doute : 43.
 
-Textes validés par un humain : 0.
+Textes validés par un humain : 20.
