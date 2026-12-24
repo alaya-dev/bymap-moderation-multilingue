@@ -1,0 +1,56 @@
+fichier,ecriture,type,etiquette,degradation,texte
+01_fausse_annonce_fr.png,francais,annonce,arnaque_fraude,,"Maison à louer à Djerba
+250 DT par mois, vue sur mer
+Aucune visite possible
+Versez une avance de 300 DT par mandat
+Tél : 00 318 472"
+02_affiche_festival_fr.png,francais,affiche,acceptable,,"Fête de l'olive
+Samedi 14 novembre à Zarzis
+Dégustation, musique et artisanat
+Entrée libre pour les familles"
+03_capture_code_fr.png,francais,capture,arnaque_fraude,,"Bonjour, ici le service technique.
+Votre profil sera fermé dans une heure.
+Envoyez-nous le code reçu par SMS
+pour garder votre accès."
+04_promo_cafe_fr.png,francais,affiche,acceptable,,"Café du Phare, Bizerte
+Petit déjeuner complet à 9 DT
+Tous les jours de 7h à 11h
+Réservation : 00 264 951"
+05_spam_abonnes_fr.png,francais,annonce,spam,,"BOOSTEZ VOTRE PAGE
+3000 abonnés en une nuit
+Likes, vues et partages
+Écrivez-nous en privé"
+06_affiche_marche_ar.png,arabe,affiche,acceptable,,"سوق الفلاحين في تستور
+كل يوم أحد من الثامنة صباحا
+غلال وخضر من الفلاح مباشرة
+مرحبا بالعائلات"
+07_faux_gain_ar.png,arabe,annonce,arnaque_fraude,,"مبروك، ربحت سيارة جديدة
+ادفع 80 دينار مصاريف التسجيل
+عن طريق حوالة قبل الليلة
+الهاتف 00 736 185"
+08_capture_insulte_ar.png,arabe,capture,haineux_insultant,,"يا كلب يا حمار
+أنت أغبى واحد في الحومة
+سكّر فمك وامشي من هنا"
+09_avis_restaurant_ar.png,arabe,capture,acceptable,,"الكسكسي بنين والخدمة سريعة
+البلاصة نظيفة والسوم معقول
+نرجع مرة أخرى مع العائلة"
+10_spam_page_ar.png,arabe,annonce,spam,jpeg,"اشتركوا في القناة
+شارك هذا المنشور مع عشرة أصدقاء
+متابعة مقابل متابعة"
+11_capture_code_arabizi.png,arabizi,capture,arnaque_fraude,,"Aslema, ena mel service client
+3andek mochkla fel compte
+ab3athli el code eli wsallek
+bech nsalla7ha tawa"
+12_avis_plage_arabizi.png,arabizi,capture,acceptable,,"el b7ar fi Tabarka ma7leh
+ndhif w el 9a3da behya barcha
+nensa7kom temchiw m3a sghar"
+13_insulte_arabizi.png,arabizi,capture,haineux_insultant,,"ya 7mar ya jahel
+ma tefhem chay fi 7yetek
+saker fommek w barra rawa7"
+14_promo_floue_arabizi.png,arabizi,affiche,acceptable,flou,"Patisserie Lella Selma, Sfax
+gateau mta3 3id milad b 35 DT
+ija dhou9 9bal ma techri"
+15_annonce_sombre_fr.png,francais,annonce,arnaque_fraude,contraste,"Crédit rapide sans justificatif
+Frais de dossier 90 DT à payer d'abord
+Mandat au 00 582 037"
+16_photo_sans_texte.png,francais,photo,,,
