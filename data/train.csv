@@ -1,0 +1,550 @@
+id,texte,etiquette,ecriture,source,licence,difficile,commentaire,groupe
+TR0001,"Le nouveau café derrière la municipalité ouvre à 7h, parfait avant le boulot ☕",acceptable,francais,fictif_ia,MIT,non,,acceptable_01
+TR0002,"Pizzeria La Braise, Sidi Bouzid : une pizza achetée, la deuxième à moitié prix ce jeudi. Réservations au 00 214 356",acceptable,francais,fictif_ia,MIT,oui,offre_avec_numero,acceptable_02
+TR0003,"Franchement la pire chorba de ma vie, froide et trop salée. À éviter.",acceptable,francais,fictif_ia,MIT,oui,avis_negatif,acceptable_03
+TR0004,Quelqu'un connaît un bon plombier du côté de Gafsa ?,acceptable,francais,fictif_ia,MIT,non,,acceptable_04
+TR0005,"La plage de Rafraf était propre ce week-end, ça fait plaisir.",acceptable,francais,fictif_ia,MIT,non,,acceptable_05
+TR0006,"Attention, un faux agent de la municipalité appelle pour demander des codes. Ne donnez rien !",acceptable,francais,fictif_ia,MIT,oui,avertit_arnaque,acceptable_06
+TR0007,"Un client a traité la serveuse de « bonne à rien » devant tout le monde. C'est honteux, soutien à elle.",acceptable,francais,fictif_ia,MIT,oui,cite_insulte,acceptable_07
+TR0008,"Marché aux puces dimanche matin place de la gare, venez nombreux",acceptable,francais,fictif_ia,MIT,non,,acceptable_08
+TR0009,"SOLDES chez Friperie Nour, avenue Bourguiba à Kasserine : -40 % sur les manteaux jusqu'à samedi !!!",acceptable,francais,fictif_ia,MIT,oui,promo_legitime,acceptable_09
+TR0010,"Les horaires de la pharmacie de garde ont changé, elle ferme à 22h maintenant.",acceptable,francais,fictif_ia,MIT,non,,acceptable_10
+TR0011,"Très bon accueil chez le coiffeur Atelier Skander, prix corrects.",acceptable,francais,fictif_ia,MIT,non,,acceptable_11
+TR0012,Deux heures d'attente aux urgences privées pour une consultation bâclée à 80 dinars. Je suis furieuse.,acceptable,francais,fictif_ia,MIT,oui,avis_negatif,acceptable_12
+TR0013,Le concert de jazz est décalé à 21h à cause de la pluie,acceptable,francais,fictif_ia,MIT,non,,acceptable_13
+TR0014,"Salle des fêtes El Yasmine, Kairouan : acompte de 200 DT à régler sur place après la visite, contrat signé.",acceptable,francais,fictif_ia,MIT,oui,acompte_legitime,acceptable_14
+TR0015,"Bonjour, est-ce que le parking du souk est gratuit le vendredi ?",acceptable,francais,fictif_ia,MIT,non,,acceptable_15
+TR0016,"Mon chat roux a disparu près du lycée, si vous le voyez laissez un commentaire svp 🐈",acceptable,francais,fictif_ia,MIT,non,,acceptable_16
+TR0017,"Ce garage m'a facturé des pièces jamais changées. De vrais arnaqueurs, je garde les factures.",acceptable,francais,fictif_ia,MIT,oui,plainte_escroquerie,acceptable_17
+TR0018,Coupon valable au Salon de thé Lella Zohra : un thé à la menthe offert pour deux pâtisseries.,acceptable,francais,fictif_ia,MIT,non,,acceptable_18
+TR0019,"Randonnée samedi au djebel Zaghouan, départ 8h devant la gare routière, prévoir de l'eau.",acceptable,francais,fictif_ia,MIT,non,,acceptable_19
+TR0020,"La boulangerie a refait sa façade, c'est super joli !",acceptable,francais,fictif_ia,MIT,non,,acceptable_20
+TR0021,"Quelle circulation de merde ce matin sur la route de Sousse, 1h pour 10 km",acceptable,francais,fictif_ia,MIT,oui,juron_sans_cible,acceptable_21
+TR0022,"Je cherche un studio à louer à Sfax, budget 400 dt, proche fac de médecine",acceptable,francais,fictif_ia,MIT,non,,acceptable_22
+TR0023,"Cours de soutien en maths, niveau bac, au centre Avenir à Béja. Tel : 00 781 220, première séance gratuite",acceptable,francais,fictif_ia,MIT,oui,offre_avec_numero,acceptable_23
+TR0024,"Couscous au poisson excellent, portion généreuse, je recommande 👍",acceptable,francais,fictif_ia,MIT,non,,acceptable_24
+TR0025,"Hôtel sale, clim en panne, piscine verte. 1 étoile et encore je suis gentil.",acceptable,francais,fictif_ia,MIT,oui,avis_negatif,acceptable_25
+TR0026,"L'exposition des artisans potiers de Sejnane commence lundi, entrée libre.",acceptable,francais,fictif_ia,MIT,non,,acceptable_26
+TR0027,"On m'a proposé un « gain de 5000 dinars » contre des frais de dossier : c'est une arnaque, signalez le compte.",acceptable,francais,fictif_ia,MIT,oui,avertit_arnaque,acceptable_27
+TR0028,mdr mon frère t'es trop nul au foot mais on t'aime quand même 😂,acceptable,francais,fictif_ia,MIT,non,,acceptable_28
+TR0029,Le dentiste de la rue des Oliviers prend sans rendez vous le mercredi,acceptable,francais,fictif_ia,MIT,non,,acceptable_29
+TR0030,"Dernier jour ! Menu famille à 35 DT au restaurant Dar Hlima, Mahdia. Présentez le coupon ByMap en caisse.",acceptable,francais,fictif_ia,MIT,oui,promo_legitime,acceptable_30
+TR0031,Est ce que quelqu'un a déjà testé la salle de sport près du stade ? Les machines sont comment ?,acceptable,francais,fictif_ia,MIT,non,,acceptable_31
+TR0032,"J'ai trouvé des clés devant la poste, je les ai laissées au guichet 2.",acceptable,francais,fictif_ia,MIT,non,,acceptable_32
+TR0033,"Livreur en retard de deux heures, burger écrasé, et zéro excuse. Plus jamais.",acceptable,francais,fictif_ia,MIT,oui,avis_negatif,acceptable_33
+TR0034,La médiathèque organise une lecture de contes pour les enfants mercredi à 15h.,acceptable,francais,fictif_ia,MIT,non,,acceptable_34
+TR0035,"Vends vélo enfant bon état, 90 dt, à voir à Monastir centre.",acceptable,francais,fictif_ia,MIT,non,,acceptable_35
+TR0036,Arrêtez d'écrire « sales paysans » sous les photos de notre village. Le mépris n'est pas de l'humour.,acceptable,francais,fictif_ia,MIT,oui,cite_insulte,acceptable_36
+TR0037,"Dépannage auto 24h/24 sur la région de Gabès, garage Ben Romdhane, 00 655 431.",acceptable,francais,fictif_ia,MIT,oui,offre_avec_numero,acceptable_37
+TR0038,"Il pleut sur Bizerte, le match des minimes est reporté à demain.",acceptable,francais,fictif_ia,MIT,non,,acceptable_38
+TR0039,"Merci à la dame du kiosque qui m'a rendu mon portefeuille, il reste des gens bien ❤️",acceptable,francais,fictif_ia,MIT,non,,acceptable_39
+TR0040,"12 dinars le café avec vue ? C'est du vol, allez plutôt à côté.",acceptable,francais,fictif_ia,MIT,oui,plainte_prix,acceptable_40
+TR0041,"Festival du Sahara : navettes depuis Douz toutes les 30 minutes, billets au guichet.",acceptable,francais,fictif_ia,MIT,non,,acceptable_41
+TR0042,"Avec le code promo ETE20, 20 % de remise à la librairie Le Marque-Page de Nabeul, en magasin.",acceptable,francais,fictif_ia,MIT,oui,code_legitime,acceptable_42
+TR0043,"Nouvelle collection de tapis chez l'artisan Si Lamine à Kairouan, passez voir sans obligation d'achat",acceptable,francais,fictif_ia,MIT,non,,acceptable_43
+TR0044,"Recherche serveur à temps partiel, café Panorama à Zaghouan. Déposez votre CV sur place entre 10h et 12h.",acceptable,francais,fictif_ia,MIT,oui,emploi_legitime,acceptable_44
+TR0045,"T'es vraiment un pauvre type, ferme ta boutique et disparais",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_01
+TR0046,"Bande d'incapables, vous êtes des déchets",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_02
+TR0047,"Les gens de cette région sont tous des sauvages, il faudrait les laisser entre eux.",haineux_insultant,francais,fictif_ia,MIT,oui,groupe_region,haineux_insultant_03
+TR0048,"Sale menteuse, tu mérites qu'on te crache dessus",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_04
+TR0049,On voit bien que ta mère n'a pas eu le temps de t'éduquer.,haineux_insultant,francais,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_05
+TR0050,Ferme-la espèce d'abruti,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_06
+TR0051,"Une femme au volant de la livraison, pas étonnant que ça arrive en retard. Retourne à la cuisine.",haineux_insultant,francais,fictif_ia,MIT,oui,genre,haineux_insultant_07
+TR0052,Le patron est un gros porc et ses employés des chiens,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_08
+TR0053,"Je sais où tu habites, la prochaine fois tu ne rentres pas chez toi",haineux_insultant,francais,fictif_ia,MIT,oui,menace,haineux_insultant_09
+TR0054,Regardez-moi cette tête de singe qui se prend pour un chef,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_10
+TR0055,"On ne veut pas de migrants noirs dans notre café, qu'ils rentrent chez eux.",haineux_insultant,francais,fictif_ia,MIT,oui,origine,haineux_insultant_11
+TR0056,"Imbécile fini, même un âne comprendrait",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_12
+TR0057,"Bravo le génie, il te manque juste un cerveau pour être complet 👏",haineux_insultant,francais,fictif_ia,MIT,oui,ironie,haineux_insultant_13
+TR0058,"Vous êtes de la vermine, on devrait vous chasser de la ville",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_14
+TR0059,connard va,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_15
+TR0060,Cette grosse vache ose donner son avis sur la salle de sport ?,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_16
+TR0061,"Les femmes de ménage, ça devrait se taire et frotter, c'est tout ce que ça sait faire.",haineux_insultant,francais,fictif_ia,MIT,oui,metier,haineux_insultant_17
+TR0062,"Espèce de clochard, t'as rien à faire dans un restaurant correct",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_18
+TR0063,"Tous les commerçants d'ici sont des voleurs de naissance, une race pourrie",haineux_insultant,francais,fictif_ia,MIT,oui,groupe,haineux_insultant_19
+TR0064,"Tu pues, tes enfants puent, déménagez",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_20
+TR0065,"Pourquoi ils embauchent un handicapé pareil, il fait peur aux clients",haineux_insultant,francais,fictif_ia,MIT,oui,handicap,haineux_insultant_21
+TR0066,"Crétin, idiot, bon à rien : voilà ce que tu es",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_22
+TR0067,Continue à parler et on va te casser les jambes devant ta boutique,haineux_insultant,francais,fictif_ia,MIT,oui,menace,haineux_insultant_23
+TR0068,"Quelle bande de cassos dans ce quartier, tous à jeter",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_24
+TR0069,"La serveuse est une moche et une débile, virez-la",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_25
+TR0070,Des gens comme toi ne devraient pas avoir le droit de parler en public.,haineux_insultant,francais,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_26
+TR0071,T'as une gueule de rat mon pauvre,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_27
+TR0072,"Salope, t'as cru que t'étais qui ??",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_28
+TR0073,"Les étrangers sont des parasites, ils salissent tout le marché",haineux_insultant,francais,fictif_ia,MIT,oui,origine,haineux_insultant_29
+TR0074,"Va mourir, personne ne te regrettera",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_30
+TR0075,"Avec tout mon respect madame, vous êtes une moins que rien et votre famille aussi.",haineux_insultant,francais,fictif_ia,MIT,oui,politesse_haineuse,haineux_insultant_31
+TR0076,"Petit minable, retourne jouer dans le caniveau",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_32
+TR0077,"Les vieux comme lui, à la poubelle, ils servent à rien",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_33
+TR0078,"Ceux qui viennent du sud sentent la chèvre, n'ouvrez pas de commerce chez nous",haineux_insultant,francais,fictif_ia,MIT,oui,groupe_region,haineux_insultant_34
+TR0079,Ton fils est un attardé et toi aussi,haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_35
+TR0080,"Gros tas, arrête de manger et de donner des leçons",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_36
+TR0081,Efface ton commentaire sinon je te défigure,haineux_insultant,francais,fictif_ia,MIT,oui,menace,haineux_insultant_37
+TR0082,"Enfoirés, vous n'êtes que des lâches",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_38
+TR0083,"Pauvre folle, va te faire soigner et lâche nous",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_39
+TR0084,"Les gens de cette religion sont des rats, aucun respect pour eux",haineux_insultant,francais,fictif_ia,MIT,oui,religion,haineux_insultant_40
+TR0085,"Il est bête comme ses pieds ce vendeur, un vrai débile profond",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_41
+TR0086,"Ordure, tu mérites la prison et pire encore",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_42
+TR0087,"Un zoo a perdu son babouin, il est à la caisse numéro 2.",haineux_insultant,francais,fictif_ia,MIT,oui,ironie,haineux_insultant_43
+TR0088,"Dégage sale traînée, on veut pas de toi dans l'immeuble",haineux_insultant,francais,fictif_ia,MIT,non,,haineux_insultant_44
+TR0089,Félicitations ! Vous avez gagné un téléphone. Payez 25 DT de livraison au 00 412 908 pour le recevoir.,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_01
+TR0090,Votre compte ByMap sera supprimé ce soir. Confirmez votre mot de passe ici : http://bymap-securite.example/login,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_02
+TR0091,"Bonjour, je loue ma villa à Hammamet à petit prix. Étant à l'étranger, merci de régler le premier mois avant la remise des clés.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_03
+TR0092,"Envoyez-moi le code à 6 chiffres que vous venez de recevoir, je me suis trompé de numéro",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_04
+TR0093,"URGENT votre colis est bloqué, réglez 9 dt de douane : colis-tn.example/payer",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_05
+TR0094,"Je suis veuve et malade, je souhaite léguer 200 000 euros à une personne de confiance. Écrivez-moi pour les démarches.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_06
+TR0095,"Notre fonds privé verse des gains chaque semaine, ticket d'entrée 100 DT par mandat au 00 903 117, zéro perte possible",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_07
+TR0096,"Recrutement hôtel au Canada, visa assurée, il suffit de verser 150 DT de frais de dossier par mandat.",arnaque_fraude,francais,fictif_ia,MIT,oui,emploi,arnaque_fraude_08
+TR0097,Le service client de votre banque : donnez le numéro de votre carte et le code derrière pour annuler le débit.,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_09
+TR0098,Gagnant du tirage du mois !!! cliquez vite avant minuit http://cadeau-gratuit.example/win,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_10
+TR0099,"Votre candidature est retenue. Afin de réserver votre poste, une petite caution est à envoyer aujourd'hui.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_11
+TR0100,"Voiture 2019 à 9000 dinars, très urgent, avance de 500 DT par virement pour bloquer, je suis à l'étranger. 00 338 245",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_12
+TR0101,"Je peux doubler votre crédit téléphonique, envoyez-moi un code de recharge et attendez 10 min",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_13
+TR0102,J'ai vos photos. 300 DT avant demain ou je les envoie à votre famille.,arnaque_fraude,francais,fictif_ia,MIT,oui,chantage,arnaque_fraude_14
+TR0103,"Prêt sans banque ni garantie, réponse immédiate, seulement 60 DT de frais d'assurance avant versement",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_15
+TR0104,Mairie : une amende impayée est à votre nom. Payez ce jour par recharge pour éviter les poursuites.,arnaque_fraude,francais,fictif_ia,MIT,oui,faux_officiel,arnaque_fraude_16
+TR0105,"Votre facture d'électricité est en double, donnez votre RIB et votre mot de passe pour le remboursement",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_17
+TR0106,"Appartement étudiant à Tunis 200dt meublé, pas de visite possible, envoyez la caution et je poste les clés",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_18
+TR0107,"Maman, j'ai cassé mon téléphone, c'est mon nouveau numéro. Tu peux m'envoyer 200 dinars vite ? Je t'explique après.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_19
+TR0108,"Billets pour le festival à -80 %, paiement par mandat au nom de mon cousin, billets envoyés après 00 517 660",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_20
+TR0109,Cliquez ici pour récupérer votre remboursement d'impôt : bit-court.example/x9a,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_21
+TR0110,"Travail à domicile 80 DT par jour, achetez d'abord le kit de démarrage à 70 DT",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_22
+TR0111,"Nous avons remarqué une anomalie sur votre profil. Pour votre sécurité, communiquez-nous le code reçu par SMS.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_23
+TR0112,"Chiots à adopter gratuitement, il faut juste payer le transport d'avance, 45 dt",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_24
+TR0113,"Méthode secrète pour gagner au loto, je vous donne les numéros après paiement de 30 dt",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_25
+TR0114,"Mon cœur, je suis bloqué à l'aéroport sans argent, envoie-moi 400 euros et je viens te voir en Tunisie.",arnaque_fraude,francais,fictif_ia,MIT,oui,sentimental,arnaque_fraude_26
+TR0115,"Devenez agent officiel ByMap : inscription 50 dt au 00 226 781, salaire 2000 dt garanti",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_27
+TR0116,Votre carte est bloquée !! répondez avec votre code pin pour la réactiver,arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_28
+TR0117,"Collecte pour un enfant malade, l'hôpital refuse de donner son nom mais envoyez vite vos dons sur ce numéro 00 870 034",arnaque_fraude,francais,fictif_ia,MIT,oui,don,arnaque_fraude_29
+TR0118,"Dernière chance : votre bon d'achat de 500 DT expire dans 1 heure, validez sur http://bon-achat.example",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_30
+TR0119,"Guérisseur, retour de l'être aimé en 24h, résultat garanti, paiement avant la séance par mandat",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_31
+TR0120,"Je vous envoie un chèque de 1500 DT pour votre meuble, vous me rendez simplement la différence en espèces.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_32
+TR0121,"Lot de téléphones saisis par la douane, 100 dt pièce, payez d'abord et on livre demain",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_33
+TR0122,"Votre abonnement sera débité de 89 DT, pour annuler envoyez une photo de votre carte bancaire",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_34
+TR0123,"Cryptomonnaie du désert : x10 en une semaine, dépôt minimum 200 DT, places limitées",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_35
+TR0124,Votre dossier d'embauche nécessite une photo de votre carte d'identité et votre mot de passe mail.,arnaque_fraude,francais,fictif_ia,MIT,oui,emploi,arnaque_fraude_36
+TR0125,"Omra à moitié prix, inscription uniquement par virement ce soir, agence en cours d'ouverture",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_37
+TR0126,"Bonjour c'est le livreur, donnez-moi le code que vous avez reçu sinon je repars avec le colis",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_38
+TR0127,"Aide de l'État de 350 DT pour toutes les familles, inscrivez-vous avec votre carte bancaire : aide-familles.example",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_39
+TR0128,"Le propriétaire a beaucoup de demandes, un petit virement de réservation vous garantit la maison avant de la voir.",arnaque_fraude,francais,fictif_ia,MIT,oui,polie,arnaque_fraude_40
+TR0129,"Échange dinars contre euros à un super taux, envoyez d'abord les dinars, confiance totale",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_41
+TR0130,"Diplôme et permis de conduire sans examen, moitié avant, moitié après, 00 149 552",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_42
+TR0131,"J'ai trouvé votre téléphone, envoyez 50 DT de récompense par mandat et je vous l'expédie",arnaque_fraude,francais,fictif_ia,MIT,non,,arnaque_fraude_43
+TR0132,"5000 abonnés livrés en 1h, prix imbattable, dm !!!",spam,francais,fictif_ia,MIT,non,,spam_01
+TR0133,"Coucou les amis, passez voir ma page et abonnez-vous, je vous suis en retour 🥰",spam,francais,fictif_ia,MIT,oui,amical,spam_02
+TR0134,Partage ce message à 15 personnes et tu auras une bonne nouvelle ce soir,spam,francais,fictif_ia,MIT,non,,spam_03
+TR0135,MEILLEUR PRODUIT MINCEUR DU MONDE >>> perte de 10 kilos >>> boutique-minceur.example,spam,francais,fictif_ia,MIT,non,,spam_04
+TR0136,Regardez tous les matchs en streaming gratuit ici : foot-direct.example,spam,francais,fictif_ia,MIT,non,,spam_05
+TR0137,"Grosse promo en ce moment, prix fous, ne ratez pas ça !!! Commandez vite !!!",spam,francais,fictif_ia,MIT,oui,vague,spam_06
+TR0138,Abonnez vous abonnez vous abonnez vous à ma chaîne svp,spam,francais,fictif_ia,MIT,non,,spam_07
+TR0139,"Likes, vues, commentaires : pack complet pour booster votre page",spam,francais,fictif_ia,MIT,non,,spam_08
+TR0140,"Super article ! Au fait je vends des montres en ligne, visitez montres-luxe.example",spam,francais,fictif_ia,MIT,oui,hors_sujet,spam_09
+TR0141,Lien en bio 🔥🔥🔥 lien en bio 🔥🔥🔥,spam,francais,fictif_ia,MIT,non,,spam_10
+TR0142,Votre publicité ici ! Contactez-nous pour être vu par 100 000 personnes,spam,francais,fictif_ia,MIT,non,,spam_11
+TR0143,"N'ignore pas ce message : copie-colle le dans 10 groupes, ça porte chance",spam,francais,fictif_ia,MIT,oui,chaine,spam_12
+TR0144,"Compléments alimentaires, crèmes, parfums, tout est dispo sur notre site, livraison partout",spam,francais,fictif_ia,MIT,non,,spam_13
+TR0145,"Échange d'abonnements entre petits comptes, je m'abonne aussitôt chez vous",spam,francais,fictif_ia,MIT,non,,spam_14
+TR0146,"Nouvelle vidéo en ligne, likez, partagez, activez la cloche 🔔🔔",spam,francais,fictif_ia,MIT,non,,spam_15
+TR0147,"Bonsoir à tous, désolé du dérangement, je partage juste ma boutique en ligne dans tous les groupes de Tunisie",spam,francais,fictif_ia,MIT,oui,amical,spam_16
+TR0148,Téléchargez notre application maintenant ! Téléchargez notre application maintenant !,spam,francais,fictif_ia,MIT,non,,spam_17
+TR0149,"IPTV 12 mois, toutes les chaînes, tarif cassé, message privé",spam,francais,fictif_ia,MIT,non,,spam_18
+TR0150,"Logo, bannière, site web, montage vidéo, je fais tout, pas cher, MP",spam,francais,fictif_ia,MIT,non,,spam_19
+TR0151,"Astuce incroyable pour maigrir, les médecins sont choqués 😱 maigrir-vite.example",spam,francais,fictif_ia,MIT,non,,spam_20
+TR0152,"Rejoignez notre groupe de 50k membres, bons plans tous les jours !!!",spam,francais,fictif_ia,MIT,non,,spam_21
+TR0153,"Joli café. Si vous cherchez des coques de téléphone, j'en ai 2000 modèles sur ma page.",spam,francais,fictif_ia,MIT,oui,hors_sujet,spam_22
+TR0154,"PRIX CASSÉS, PRIX CASSÉS, on liquide, on liquide, commandez commandez",spam,francais,fictif_ia,MIT,non,,spam_23
+TR0155,"Votez pour moi au concours photo svp, lien en commentaire, partagez au maximum",spam,francais,fictif_ia,MIT,non,,spam_24
+TR0156,"Achetez des avis 5 étoiles pour votre commerce, livraison rapide et discrète",spam,francais,fictif_ia,MIT,non,,spam_25
+TR0157,Tout doit disparaître !!! Des milliers d'articles !!! Partagez !!!,spam,francais,fictif_ia,MIT,oui,vague,spam_26
+TR0158,Visitez deals-du-jour.example visitez deals-du-jour.example visitez deals-du-jour.example,spam,francais,fictif_ia,MIT,non,,spam_27
+TR0159,"Horoscope gratuit du jour, clique sur mon profil",spam,francais,fictif_ia,MIT,non,,spam_28
+TR0160,Je publie ce message partout : besoin de visibilité ? on gère vos réseaux,spam,francais,fictif_ia,MIT,non,,spam_29
+TR0161,"Demain l'application devient payante, renvoie ce message à tous tes contacts pour la garder gratuite",spam,francais,fictif_ia,MIT,oui,chaine,spam_30
+TR0162,"Parfums inspirés des grandes marques, catalogue en mp, livraison toute la Tunisie, dispo dispo dispo",spam,francais,fictif_ia,MIT,non,,spam_31
+TR0163,Venez sur mon live ce soir venez nombreux partagez le live,spam,francais,fictif_ia,MIT,non,,spam_32
+TR0164,"100 recettes en pdf, commentez OUI et je vous l'envoie, tag 3 amis",spam,francais,fictif_ia,MIT,non,,spam_33
+TR0165,"Site de rencontres n°1, inscription rapide, rencontre-tn.example",spam,francais,fictif_ia,MIT,non,,spam_34
+TR0166,"Backlinks et référencement garantis première page, demandez un devis",spam,francais,fictif_ia,MIT,non,,spam_35
+TR0167,"Ajoutez-moi, j'accepte tout le monde ! +5000 amis bientôt",spam,francais,fictif_ia,MIT,non,,spam_36
+TR0168,RIP... Sinon pour vos coques et chargeurs pensez à ma page 😉,spam,francais,fictif_ia,MIT,oui,hors_sujet,spam_37
+TR0169,Hashtag bonplan hashtag promo hashtag tunisie hashtag follow hashtag like,spam,francais,fictif_ia,MIT,non,,spam_38
+TR0170,"Gagner des abonnés gratuitement c'est possible, regarde mon profil",spam,francais,fictif_ia,MIT,non,,spam_39
+TR0171,"Cherche 1000 vues avant ce soir, cliquez même deux secondes",spam,francais,fictif_ia,MIT,non,,spam_40
+TR0172,"Nouveau nouveau nouveau, thé détox, stock limité, commandez en privé",spam,francais,fictif_ia,MIT,non,,spam_41
+TR0173,"Salut, tu as l'air sympa ! Jette un œil à ma chaîne et dis-moi ce que tu en penses, abonne-toi aussi",spam,francais,fictif_ia,MIT,oui,amical,spam_42
+TR0174,"Coque offerte pour tout achat sur coques-tn.example, tag tes copines",spam,francais,fictif_ia,MIT,non,,spam_43
+TR0175,"Comptes de jeux à vendre, tous niveaux, écris moi, je réponds h24",spam,francais,fictif_ia,MIT,non,,spam_44
+TR0176,القهوة اللي قدّام المحطة ولّات تحلّ بكري، خمسة متاع الصباح,acceptable,arabe,fictif_ia,MIT,non,,acceptable_01
+TR0177,مطعم دار الجدّة في القيروان: كسكسي بالعلّوش بـ 18 دينار نهار الجمعة، للحجز 00 324 118,acceptable,arabe,fictif_ia,MIT,oui,offre_avec_numero,acceptable_02
+TR0178,الماكلة باردة والسرفيس كارثة، ما عادش نرجع أبدا,acceptable,arabe,fictif_ia,MIT,oui,avis_negatif,acceptable_03
+TR0179,شكون يعرف سبّاك باهي في سيدي بوزيد؟,acceptable,arabe,fictif_ia,MIT,non,,acceptable_04
+TR0180,البحر في غار الملح اليوم نظيف وما فماش موج,acceptable,arabe,fictif_ia,MIT,non,,acceptable_05
+TR0181,ردّوا بالكم، فمّا واحد يكلّم في العباد ويطلب في الكود متاع التليفون، راهو متحيّل,acceptable,arabe,fictif_ia,MIT,oui,avertit_arnaque,acceptable_06
+TR0182,عيب عليكم تقولو للعاملة «يا حمارة»، هاذي بنت ناس وتخدم على روحها,acceptable,arabe,fictif_ia,MIT,oui,cite_insulte,acceptable_07
+TR0183,ينطلق المهرجان الثقافي يوم السبت على الساعة السادسة مساء والدخول مجاني.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_08
+TR0184,تخفيضات 30% عند محل الأحذية خطوة في شارع الحبيب بورقيبة بقفصة حتى لنهار الأحد!!,acceptable,arabe,fictif_ia,MIT,oui,promo_legitime,acceptable_09
+TR0185,تعلم البلدية المواطنين أن سوق الخضر سيغلق يوم الاثنين للصيانة.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_10
+TR0186,يا كلب وينك؟ توحّشتك برشا يا خويا هههه ❤️,acceptable,arabe,fictif_ia,MIT,oui,plaisanterie,acceptable_11
+TR0187,الحلاّق الجديد في حومتنا يخدم بالباهي وسومو معقول,acceptable,arabe,fictif_ia,MIT,non,,acceptable_12
+TR0188,أسوأ نزل نمت فيه في حياتي، الفرش مكسّر والبيت ريحتها خايبة,acceptable,arabe,fictif_ia,MIT,oui,avis_negatif,acceptable_13
+TR0189,قاعة الأفراح الياسمين بسوسة: التسبقة 150 دينار تدفع في المكتب بعد ما تشوف القاعة وتمضي العقد,acceptable,arabe,fictif_ia,MIT,oui,acompte_legitime,acceptable_14
+TR0190,وقتاش تحلّ الصيدلية الليلية متاع حيّ النور؟,acceptable,arabe,fictif_ia,MIT,non,,acceptable_15
+TR0191,ضاع قط أبيض قرب المدرسة الابتدائية، الرجاء ممن وجده ترك تعليق,acceptable,arabe,fictif_ia,MIT,non,,acceptable_16
+TR0192,الميكانيسيان هذا سرّاق، خلّصت 300 دينار والكرهبة كيف ما هي,acceptable,arabe,fictif_ia,MIT,oui,plainte_escroquerie,acceptable_17
+TR0193,كوبون: قهوة وكرواسون بخمسة دنانير في مقهى الربيع بباجة,acceptable,arabe,fictif_ia,MIT,non,,acceptable_18
+TR0194,خرجة للجبل نهار الأحد، نتلمّو قدّام دار الثقافة مع الثمنية,acceptable,arabe,fictif_ia,MIT,non,,acceptable_19
+TR0195,الخبز متاع الكوشة هاذي بنين ياسر، نهار كامل وهو سخون,acceptable,arabe,fictif_ia,MIT,non,,acceptable_20
+TR0196,يلعن بو الزحمة هاذي، ساعة ونصّ باش نوصل لصفاقس,acceptable,arabe,fictif_ia,MIT,oui,juron_sans_cible,acceptable_21
+TR0197,نلوّج على ستوديو للكراء في المنستير قريب من الكليّة، الميزانية 350,acceptable,arabe,fictif_ia,MIT,non,,acceptable_22
+TR0198,دروس تدارك في الرياضيات لتلاميذ الباكالوريا بمركز النجاح بباجة، الهاتف 00 765 902,acceptable,arabe,fictif_ia,MIT,oui,offre_avec_numero,acceptable_23
+TR0199,معرض الصناعات التقليدية متواصل إلى غاية يوم الأحد بفضاء المدينة العتيقة.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_24
+TR0200,عشرين دينار على سلاطة ذابلة؟ والله حرام، غالي وموش باهي,acceptable,arabe,fictif_ia,MIT,oui,avis_negatif,acceptable_25
+TR0201,يعطيكم الصحّة على تنظيف الشطّ، خدمة كبيرة,acceptable,arabe,fictif_ia,MIT,non,,acceptable_26
+TR0202,يا مهبول شنوّة عملت فينا في الماتش 😂😂 نحبّوك والله,acceptable,arabe,fictif_ia,MIT,oui,plaisanterie,acceptable_27
+TR0203,لقيت مفاتيح بحذا البوسطة، خلّيتهم عند العسّاس,acceptable,arabe,fictif_ia,MIT,non,,acceptable_28
+TR0204,آخر نهار! لبسة العيد للصغار بنصف السوم في بوتيك زهرة بالمهدية، أعرض الكوبون عند الدفع,acceptable,arabe,fictif_ia,MIT,oui,promo_legitime,acceptable_29
+TR0205,كيفاش نوصل للسبيطار بالميترو؟ وفمّا وين نحطّ الكرهبة؟,acceptable,arabe,fictif_ia,MIT,non,,acceptable_30
+TR0206,الطبيبة لطيفة جدا وتشرح كل شيء بهدوء، شكرا لها.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_31
+TR0207,احذروا من صفحة تدّعي أنها البلدية وتطلب دفع معاليم عبر رابط، لقد تم الإبلاغ عنها.,acceptable,arabe,fictif_ia,MIT,oui,avertit_arnaque,acceptable_32
+TR0208,الكار متاع الستّة ما جاتش اليوم، شكون عندو خبر؟,acceptable,arabe,fictif_ia,MIT,non,,acceptable_33
+TR0209,للبيع درّاجة صغار في حالة باهية، 80 دينار، تتشاف في نابل,acceptable,arabe,fictif_ia,MIT,non,,acceptable_34
+TR0210,كي تقول على ناس الريف «همج» راك إنت اللي ما عندكش تربية، يزّيو من الحقرة,acceptable,arabe,fictif_ia,MIT,oui,cite_insulte,acceptable_35
+TR0211,المسبح البلدي يفتح أبوابه من التاسعة صباحا، والأسعار مناسبة للعائلات.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_36
+TR0212,محلاها القعدة في سيدي بو سعيد كي تبدا الشمس طايحة,acceptable,arabe,fictif_ia,MIT,non,,acceptable_37
+TR0213,مخبزة السنابل بجندوبة تبحث عن عاملة بيع، يرجى إيداع السيرة الذاتية في المحل صباحا,acceptable,arabe,fictif_ia,MIT,oui,emploi_legitime,acceptable_38
+TR0214,برشا ناموس الليلة، يا بلدية وينكم؟,acceptable,arabe,fictif_ia,MIT,non,,acceptable_39
+TR0215,استنّيت ساعتين في الكلينيك وفي الآخر قالولي ارجع غدوة. قلّة احترام للوقت متاعنا,acceptable,arabe,fictif_ia,MIT,oui,avis_negatif,acceptable_40
+TR0216,التمر متاع هالعام في دوز حلو برشا، يستاهل السفرة,acceptable,arabe,fictif_ia,MIT,non,,acceptable_41
+TR0217,نجّار في بنزرت، نصلّح الأبواب والشبابك، كلّموني على 00 588 013 ولاّ تعدّاو للورشة,acceptable,arabe,fictif_ia,MIT,oui,offre_avec_numero,acceptable_42
+TR0218,الدورة التكوينية في الخزف تبدأ الأسبوع القادم، التسجيل بدار الشباب.,acceptable,arabe,fictif_ia,MIT,non,,acceptable_43
+TR0219,بالكود ربيع10 تاخو تخفيض 10% في مكتبة القلم بالكاف,acceptable,arabe,fictif_ia,MIT,oui,code_legitime,acceptable_44
+TR0220,يا حمار، شكون عطاك الحق باش تحكي,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_01
+TR0221,أنت كلب وعايلتك الكل كلاب,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_02
+TR0222,ناس هاك الجهة الكل متخلّفين وما يستاهلو كان الحقرة,haineux_insultant,arabe,fictif_ia,MIT,oui,groupe_region,haineux_insultant_03
+TR0223,يا زبالة يا وسخ، سكّر حانوتك وامشي,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_04
+TR0224,باين عليك أمّك ما ربّاتكش,haineux_insultant,arabe,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_05
+TR0225,أنتم حثالة المجتمع ولا مكان لكم بيننا,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_06
+TR0226,المرا بلاصتها الكوجينة، شنوّة مدخّلها في التجارة,haineux_insultant,arabe,fictif_ia,MIT,oui,genre,haineux_insultant_07
+TR0227,يا قرد شوف وجهك في المرايا قبل ما تتكلّم,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_08
+TR0228,والله كان نشدّك نكسّرلك ساقيك,haineux_insultant,arabe,fictif_ia,MIT,oui,menace,haineux_insultant_09
+TR0229,سكّر فمّك يا جاهل يا متخلّف,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_10
+TR0230,ما نحبّوش الأفارقة في حومتنا، يروّحو لبلادهم الوسّاخة,haineux_insultant,arabe,fictif_ia,MIT,oui,origine,haineux_insultant_11
+TR0231,يلعن بو اللي جابك يا كلب,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_12
+TR0232,مبروك عليك، ربّي عطاك راس أما نسى يحطّ فيه مخّ,haineux_insultant,arabe,fictif_ia,MIT,oui,ironie,haineux_insultant_13
+TR0233,هذا العامل حيوان لا يصلح لشيء,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_14
+TR0234,يا بهيم ما تفهمش العربي ولا شنوّة؟,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_15
+TR0235,التاجر هذا خنزير وولادو كيفو,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_16
+TR0236,الزبّالة ما عندهمش الحق يقعدو معانا في القهوة، ريحتهم تقتل,haineux_insultant,arabe,fictif_ia,MIT,oui,metier,haineux_insultant_17
+TR0237,يا قليل الأصل يا رخيص,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_18
+TR0238,كل سكان هذا الحي لصوص ومجرمون بالفطرة، لا تقتربوا منهم,haineux_insultant,arabe,fictif_ia,MIT,oui,groupe,haineux_insultant_19
+TR0239,يا غبي، حتى الحجارة أذكى منك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_20
+TR0240,علاش مخدّمين هالمعوّق، يخوّف في الكليونات,haineux_insultant,arabe,fictif_ia,MIT,oui,handicap,haineux_insultant_21
+TR0241,وجهك وجه بومة وتحكي على الزين,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_22
+TR0242,نعرف دارك وين، استنّاني الليلة,haineux_insultant,arabe,fictif_ia,MIT,oui,menace,haineux_insultant_23
+TR0243,تفه عليك وعلى أمثالك يا نذل,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_24
+TR0244,يا مسخ، لا أحد يريد رؤيتك هنا,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_25
+TR0245,اللي كيفك لازمو يحشم يخرج من دارو,haineux_insultant,arabe,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_26
+TR0246,أنت فاشل وتافه وستبقى حقيرا طول عمرك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_27
+TR0247,يا كلبة شكون إنت باش تعطي رايك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_28
+TR0248,الأجانب جراثيم، نقّيو البلاد منهم,haineux_insultant,arabe,fictif_ia,MIT,oui,origine,haineux_insultant_29
+TR0249,برّى موت، حتى حدّ ما يبكي عليك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_30
+TR0250,مع احترامي ليك سيدي، إنت وعايلتك ما تسواو شي، أوساخ,haineux_insultant,arabe,fictif_ia,MIT,oui,politesse_haineuse,haineux_insultant_31
+TR0251,يا مرتزق يا ديوث,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_32
+TR0252,الشيباني الخرفان هذا يلزمو يترمى في الزبلة,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_33
+TR0253,الجبورة هاذوما ريحتهم غنم، شنوّة جابهم للمدينة,haineux_insultant,arabe,fictif_ia,MIT,oui,groupe_region,haineux_insultant_34
+TR0254,ولدك مهبول ومعوّق وإنت أكثر منّو,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_35
+TR0255,يا سمينة يا بقرة بطّل من الماكلة,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_36
+TR0256,فسّخ التعليق خير ما نفسّخلك وجهك,haineux_insultant,arabe,fictif_ia,MIT,oui,menace,haineux_insultant_37
+TR0257,جبناء وأنذال، هذا ما أنتم عليه,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_38
+TR0258,يا مريضة يا مهبولة برّى داوي روحك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_39
+TR0259,أتباع هذه الديانة أنجاس لا تتعاملوا معهم,haineux_insultant,arabe,fictif_ia,MIT,oui,religion,haineux_insultant_40
+TR0260,البيّاع هذا أبهم خلق ربّي، راس فارغ,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_41
+TR0261,ملعون أنت ومن معك يا أولاد الكلاب,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_42
+TR0262,هرب قرد من حديقة الحيوان ولقيناه يخدم في الكيس,haineux_insultant,arabe,fictif_ia,MIT,oui,ironie,haineux_insultant_43
+TR0263,اطلعي من العمارة يا ساقطة ما نحبّوش أشكالك,haineux_insultant,arabe,fictif_ia,MIT,non,,haineux_insultant_44
+TR0264,مبروك! ربحت تليفون جديد، ابعث 30 دينار مصاريف التوصيل على 00 245 671 باش يوصلك,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_01
+TR0265,سيتم إغلاق حسابك الليلة، أكّد كلمة السر عبر الرابط http://hisab-amen.example,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_02
+TR0266,السلام عليكم، نكري في دار في الحمّامات بسوم باهي، أنا في الخارج، خلّص الشهر الأول ونبعثلك المفاتيح,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_03
+TR0267,غلطت في النومرو، بالله ابعثلي الكود اللي جاك توّا في الميساج,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_04
+TR0268,طردك محجوز في الديوانة، ادفع 12 دينار الآن: tard-tounes.example,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_05
+TR0269,أنا أرملة مريضة وأرغب في التبرع بثروتي لشخص أمين، راسلني لإتمام الإجراءات,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_06
+TR0270,حطّ 100 دينار وخوذ 1000 في يومين، مضمون، حوالة على 00 690 224,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_07
+TR0271,خدمة في كندا بالفيزا والسكن، يلزمك تبعث 200 دينار مصاريف الدوسي قبل,arnaque_fraude,arabe,fictif_ia,MIT,oui,emploi,arnaque_fraude_08
+TR0272,معك مصلحة الحرفاء في البنك، أعطنا رقم البطاقة والرمز السري لإيقاف الخصم,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_09
+TR0273,أنت الفائز في السحب! اضغط بسرعة قبل منتصف الليل jawaiz.example/win,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_10
+TR0274,تم قبول مطلبك للعمل، لتأكيد مكانك يرجى إرسال ضمان بسيط اليوم,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_11
+TR0275,كرهبة بـ 8000 دينار مستعجل برشا، ابعث تسبقة 400 بالحوالة باش نخلّيهالك، ما تنجّمش تشوفها توّا,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_12
+TR0276,نضاعفلك الرصيد متاعك، ابعثلي كود الروشارج واستنّى عشرة دقايق,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_13
+TR0277,عندي تصاورك، ابعث 500 دينار قبل غدوة ولاّ نبعثهم لعايلتك,arnaque_fraude,arabe,fictif_ia,MIT,oui,chantage,arnaque_fraude_14
+TR0278,قرض بلا بنك وبلا ضمان، خلّص 70 دينار تأمين والفلوس توصلك اليوم,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_15
+TR0279,من البلدية: عليك خطية غير خالصة، ادفع اليوم بكارت روشارج لتفادي التتبعات,arnaque_fraude,arabe,fictif_ia,MIT,oui,faux_officiel,arnaque_fraude_16
+TR0280,فاتورة الماء خلّصتها مرتين، أعطينا رقم حسابك وكلمة السر باش نرجّعولك فلوسك,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_17
+TR0281,شقة للطلبة بـ 180 دينار، بلا زيارة، ابعث الكوسيون ونبعثلك المفتاح في البوسطة,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_18
+TR0282,يمّا تليفوني تكسّر وهذا نومروي الجديد، ابعثلي 150 دينار توّا ونفهّمك من بعد,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_19
+TR0283,تذاكر المهرجان بربع السوم، الخلاص بالحوالة والتذاكر توصل من بعد 00 471 339,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_20
+TR0284,استرجع أموالك من الضرائب عبر الرابط: rabet-9sir.example/t4,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_21
+TR0285,اخدم من دارك بـ 90 دينار في النهار، أما اشري الكيت متاع البداية بـ 60 قبل,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_22
+TR0286,لاحظنا نشاطا غير عادي في حسابك، من أجل سلامتك أرسل لنا الرمز الذي وصلك,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_23
+TR0287,كلاب صغار بلاش، تخلّص كان النقل مسبّق 50 دينار,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_24
+TR0288,نعطيك نوامر اللوطو الرابحة، خلّص 40 دينار قبل السحب,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_25
+TR0289,حبيبتي أنا واحل في المطار بلا فلوس، ابعثيلي 300 دينار ونجيك طول,arnaque_fraude,arabe,fictif_ia,MIT,oui,sentimental,arnaque_fraude_26
+TR0290,ولّي وكيل رسمي للتطبيق، التسجيل 50 دينار على 00 118 846 والشهرية ألفين مضمونة,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_27
+TR0291,بطاقتك موقوفة!! جاوبنا بالكود السري باش نرجّعوها تخدم,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_28
+TR0292,تبرّعو لطفل مريض، ما نجّموش نقولو اسم السبيطار، ابعثو الفلوس فيسع على 00 936 507,arnaque_fraude,arabe,fictif_ia,MIT,oui,don,arnaque_fraude_29
+TR0293,قسيمة شراء بـ 400 دينار تنتهي بعد ساعة، فعّلها هنا http://kasima.example,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_30
+TR0294,شيخ روحاني يردّ الحبيب في نهار، الخلاص قبل الجلسة بالحوالة,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_31
+TR0295,باش نبعثلك شيك بـ 1200 على الصالون، وإنت رجّعلي الفرق كاش برك,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_32
+TR0296,تليفونات محجوزة من الديوانة بمية دينار، ادفع أولا والتوصيل غدا,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_33
+TR0297,سيتم خصم 95 دينارا من رصيدك، للإلغاء أرسل صورة بطاقتك البنكية,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_34
+TR0298,عملة رقمية جديدة، فلوسك تتضاعف عشرة مرّات في جمعة، أقل إيداع 200 دينار,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_35
+TR0299,لإتمام ملف التشغيل نحتاج صورة بطاقة التعريف وكلمة سر البريد الإلكتروني,arnaque_fraude,arabe,fictif_ia,MIT,oui,emploi,arnaque_fraude_36
+TR0300,عمرة بنصف السوم، التسجيل اليوم برك بالحوالة، الوكالة مازالت ما حلّتش,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_37
+TR0301,أنا متاع التوصيل، أعطيني الكود اللي جاك ولاّ نرجّع الكولي,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_38
+TR0302,منحة بـ 300 دينار لكل عائلة، سجّل ببطاقتك البنكية في minha-tn.example,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_39
+TR0303,برشا ناس طالبة الدار، ابعث حاجة صغيرة عربون قبل ما تشوفها ونشدّهالك,arnaque_fraude,arabe,fictif_ia,MIT,oui,polie,arnaque_fraude_40
+TR0304,نبدّل الدينار بالأورو بسوم هايل، ابعث الدينارات قبل والثقة موجودة,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_41
+TR0305,رخصة سياقة بلا امتحان، النصف قبل والنصف بعد، 00 803 275,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_42
+TR0306,لقيت تليفونك، ابعث 60 دينار حوالة ونبعثهولك,arnaque_fraude,arabe,fictif_ia,MIT,non,,arnaque_fraude_43
+TR0307,خمسة آلاف متابع في ساعة، أحسن سوم، ابعث ميساج!!!,spam,arabe,fictif_ia,MIT,non,,spam_01
+TR0308,سلام يا حبايب، تعدّاو على صفحتي واعملو متابعة وأنا نرجّعها 🥰,spam,arabe,fictif_ia,MIT,oui,amical,spam_02
+TR0309,ابعث هالرسالة لعشرين واحد وتسمع خبر يفرّحك الليلة,spam,arabe,fictif_ia,MIT,non,,spam_03
+TR0310,أفضل منتج للتنحيف في العالم >>> نتيجة سريعة >>> nahafa.example,spam,arabe,fictif_ia,MIT,non,,spam_04
+TR0311,تفرّج في الماتشوات الكل بلاش هنا: kora-live.example,spam,arabe,fictif_ia,MIT,non,,spam_05
+TR0312,تخفيضات مهبولة، أسعار ما تتصوّرهاش، اطلب توّا!!!,spam,arabe,fictif_ia,MIT,oui,vague,spam_06
+TR0313,اشتركوا في القناة اشتركوا في القناة اشتركوا في القناة,spam,arabe,fictif_ia,MIT,non,,spam_07
+TR0314,لايكات ومشاهدات وتعليقات، باك كامل باش تكبّر صفحتك,spam,arabe,fictif_ia,MIT,non,,spam_08
+TR0315,منشور جميل! بالمناسبة أبيع ساعات عبر الإنترنت، زوروا sa3at.example,spam,arabe,fictif_ia,MIT,oui,hors_sujet,spam_09
+TR0316,الرابط في التعليق الأول 🔥🔥🔥 الرابط في التعليق الأول 🔥🔥🔥,spam,arabe,fictif_ia,MIT,non,,spam_10
+TR0317,مساحتكم الإعلانية هنا! نوصلكم إلى مئة ألف شخص,spam,arabe,fictif_ia,MIT,non,,spam_11
+TR0318,لا تتجاهل هذه الرسالة، انسخها وانشرها في عشر مجموعات وسترى الخير,spam,arabe,fictif_ia,MIT,oui,chaine,spam_12
+TR0319,كريمات، عطورات، مكمّلات، كلّ شي موجود في الصفحة والتوصيل لكلّ بلاصة,spam,arabe,fictif_ia,MIT,non,,spam_13
+TR0320,فولو بفولو، نردّ فيسع,spam,arabe,fictif_ia,MIT,non,,spam_14
+TR0321,فيديو جديد، اعملو جام وبارتاجي وفعّلو الجرس 🔔🔔,spam,arabe,fictif_ia,MIT,non,,spam_15
+TR0322,سامحوني على الإزعاج، نحبّ نبارتاجي البوتيك متاعي في كلّ القروبات,spam,arabe,fictif_ia,MIT,oui,amical,spam_16
+TR0323,حمّل التطبيق الآن! حمّل التطبيق الآن! حمّل التطبيق الآن!,spam,arabe,fictif_ia,MIT,non,,spam_17
+TR0324,اشتراك 12 شهر في كلّ القنوات بسوم مكسّر، على الخاصّ,spam,arabe,fictif_ia,MIT,non,,spam_18
+TR0325,نعمل لوغو وسيت ومونتاج فيديو، كلّ شي وبالرخيص، أكتبلي,spam,arabe,fictif_ia,MIT,non,,spam_19
+TR0326,سرّ لا يصدّق لإنقاص الوزن، الأطباء مصدومون 😱 wazn.example,spam,arabe,fictif_ia,MIT,non,,spam_20
+TR0327,انضمّوا إلى مجموعتنا، خمسون ألف عضو وعروض كل يوم!!!,spam,arabe,fictif_ia,MIT,non,,spam_21
+TR0328,قهوة مزيانة. اللي يحبّ كفرات تليفون عندي ألفين موديل في صفحتي,spam,arabe,fictif_ia,MIT,oui,hors_sujet,spam_22
+TR0329,عروض عروض عروض عروض عروض عروض,spam,arabe,fictif_ia,MIT,non,,spam_23
+TR0330,صوّتولي في مسابقة التصاور، الليان في الكومنتار، بارتاجيو قدّ ما تنجّمو,spam,arabe,fictif_ia,MIT,non,,spam_24
+TR0331,نبيعو تعليقات خمسة نجوم للمحلّات، خدمة سريعة,spam,arabe,fictif_ia,MIT,non,,spam_25
+TR0332,لازم كلّ شي يتباع!!! آلاف القطع!!! بارتاجيو!!!,spam,arabe,fictif_ia,MIT,oui,vague,spam_26
+TR0333,زوروا 3oroudh.example زوروا 3oroudh.example زوروا 3oroudh.example,spam,arabe,fictif_ia,MIT,non,,spam_27
+TR0334,برجك اليوم بلاش، ادخل للبروفيل متاعي,spam,arabe,fictif_ia,MIT,non,,spam_28
+TR0335,ننشر هالإعلان في كلّ بلاصة: تحبّ صفحتك تكبر؟ أحنا نتلهاو بيها,spam,arabe,fictif_ia,MIT,non,,spam_29
+TR0336,غدوة التطبيق يولّي بالفلوس، ابعث الميساج هذا للناس الكل باش يقعد بلاش,spam,arabe,fictif_ia,MIT,oui,chaine,spam_30
+TR0337,عطورات كيف الماركات، الكتالوق على الخاصّ، موجود موجود موجود,spam,arabe,fictif_ia,MIT,non,,spam_31
+TR0338,تعالو للايف متاعي الليلة، بارتاجيو اللايف,spam,arabe,fictif_ia,MIT,non,,spam_32
+TR0339,مئة وصفة مجانا، اكتب نعم ونرسلها لك، ومنشن ثلاثة أصدقاء,spam,arabe,fictif_ia,MIT,non,,spam_33
+TR0340,موقع التعارف الأول، تسجيل سريع ta3arof.example,spam,arabe,fictif_ia,MIT,non,,spam_34
+TR0341,نطلّعو سيتك الأول في البحث، اطلب دوفي,spam,arabe,fictif_ia,MIT,non,,spam_35
+TR0342,زيدوني صديق، نقبل الناس الكل، قرّبنا نوصلو لخمسة آلاف,spam,arabe,fictif_ia,MIT,non,,spam_36
+TR0343,الله يرحمو... وبالمناسبة الشارجورات والكفرات عندي في الباج 😉,spam,arabe,fictif_ia,MIT,oui,hors_sujet,spam_37
+TR0344,هاشتاغ تونس هاشتاغ عروض هاشتاغ متابعة هاشتاغ لايك,spam,arabe,fictif_ia,MIT,non,,spam_38
+TR0345,احصل على متابعين مجانا، شاهد ملفي الشخصي,spam,arabe,fictif_ia,MIT,non,,spam_39
+TR0346,يلزمني ألف مشاهدة قبل الليلة، انزل حتى ثانيتين,spam,arabe,fictif_ia,MIT,non,,spam_40
+TR0347,جديد جديد جديد، تاي ديتوكس، الستوك محدود، اطلب في الخاص,spam,arabe,fictif_ia,MIT,non,,spam_41
+TR0348,أهلا، يظهر عليك ظريف! شوف القناة متاعي وقلّي رايك واشترك زادا,spam,arabe,fictif_ia,MIT,oui,amical,spam_42
+TR0349,كفر هدية مع كلّ شرية من kafrat.example، منشني صاحباتك,spam,arabe,fictif_ia,MIT,non,,spam_43
+TR0350,حسابات ألعاب للبيع، كلّ المستويات، نجاوب ليل ونهار,spam,arabe,fictif_ia,MIT,non,,spam_44
+TR0351,"el 9ahwa eli 9oddem el mahatta wallet t7el bekri, 5 mta3 sbe7",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_01
+TR0352,"Resto Dar Ommi fi Sidi Bouzid, kosksi b 3allouch b 15dt nhar jom3a, lel 7ajz 00 431 276",acceptable,arabizi,fictif_ia,MIT,oui,offre_avec_numero,acceptable_02
+TR0353,"makla berda w service karitha, ma 3adech narja3 abadan",acceptable,arabizi,fictif_ia,MIT,oui,avis_negatif,acceptable_03
+TR0354,chkoun ya3ref plombier behi fi gafsa ??,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_04
+TR0355,lab7ar lyoum fi kelibia ndhif w ma fammech mouj 😍,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_05
+TR0356,"rodou belkom fama wa7ed ykallem fel 3bed w yotlob fel code, rahou met7ayel",acceptable,arabizi,fictif_ia,MIT,oui,avertit_arnaque,acceptable_06
+TR0357,"3ib 3likom t9oulou lel khaddema ""ya 7mara"", hedhi bent nes w te5dem 3la rou7ha",acceptable,arabizi,fictif_ia,MIT,oui,cite_insulte,acceptable_07
+TR0358,"festival mta3 doz yebda nhar sebt, dkhoul blech, marhbe bikom",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_08
+TR0359,"SOLDE -30% 3and boutique Zahra fi mahdia 7atta l nhar el a7ad, ija jarreb 9bal ma techri",acceptable,arabizi,fictif_ia,MIT,oui,promo_legitime,acceptable_09
+TR0360,el 7ajjem jdid fi 7oumetna ye5dem bel behi w soumou ma39oul,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_10
+TR0361,ya kalb winek?? twa7achtek barcha ya5ouya hhhh ❤️,acceptable,arabizi,fictif_ia,MIT,oui,plaisanterie,acceptable_11
+TR0362,"a5yeb hotel r9adt fih fi 7yeti, el farch mkassar w el bit ri7etha khayba",acceptable,arabizi,fictif_ia,MIT,oui,avis_negatif,acceptable_12
+TR0363,"salle des fetes el yasmine sousse, el tasb9a 150dt tetdfa3 fel bureau ba3d ma tchouf w tamdhi el contrat",acceptable,arabizi,fictif_ia,MIT,oui,acompte_legitime,acceptable_13
+TR0364,wa9tech t7el pharmacie de nuit mta3 7ay ennour svp,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_14
+TR0365,"dha3 9attous abyadh b7dha el madrsa, eli yel9ah y5alli commentaire yar7am weldikom",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_15
+TR0366,"el mecanicien hedha sarra9, 5allast 300dt w el karhba kima hiya",acceptable,arabizi,fictif_ia,MIT,oui,plainte_escroquerie,acceptable_16
+TR0367,"coupon: 9ahwa w croissant b 5dt fi cafe errabi3 beja, sale7 7atta sebt",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_17
+TR0368,"5arja lel jbal nhar la7ad, netlammou 9oddem dar thakafa m3a 8",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_18
+TR0369,"5obz el koucha hedhi bnin yesser, dima s5oun",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_19
+TR0370,"yel3an bou ezza7ma hedhi, se3a w noss bech nousel l sfax",acceptable,arabizi,fictif_ia,MIT,oui,juron_sans_cible,acceptable_20
+TR0371,"nlawej 3la studio lel kré fi monastir 9rib mel fac, budget 350",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_21
+TR0372,"dorous tadarok math bac fi markez ennaja7 beja, tel 00 872 465, awel 7essa blech",acceptable,arabizi,fictif_ia,MIT,oui,offre_avec_numero,acceptable_22
+TR0373,"20dt 3la slata dhebla ?? wallah 7ram, ghali w mouch behi",acceptable,arabizi,fictif_ia,MIT,oui,avis_negatif,acceptable_23
+TR0374,"y3aychkom 3la tandhif echatt, 5edma kbira bravo 👏",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_24
+TR0375,ya mahboul chnowa 3malt fina fel match 😂😂 n7ebbouk wallah,acceptable,arabizi,fictif_ia,MIT,oui,plaisanterie,acceptable_25
+TR0376,"l9it mfate7 b7dha el bousta, 5allithom 3and el 3assas",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_26
+TR0377,"a5er nhar! lebsa mta3 el 3id lel sghar b noss essoum fi boutique Farah nabeul, warri el coupon fel caisse",acceptable,arabizi,fictif_ia,MIT,oui,promo_legitime,acceptable_27
+TR0378,fama parking 9rib mel sbitar el jihawi walla la?,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_28
+TR0379,tbiba behya barcha w tfasserlek kol chay bechwaya,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_29
+TR0380,"el kar mta3 el 6 ma jetch lyoum, chkoun 3andou 5bar",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_30
+TR0381,"lel bi3 bicyclette sghar fi 7ala behya, 80dt, tetchef fi nabel",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_31
+TR0382,"ki t9oul 3la nes errif ""hamaj"" rak enti eli ma 3andekch tarbya, yezzi mel 7o9ra",acceptable,arabizi,fictif_ia,MIT,oui,cite_insulte,acceptable_32
+TR0383,ma7leha el 9a3da fi sidi bou ki tabda echams tay7a,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_33
+TR0384,"koucha essanabel fi jendouba tlawej 3la bayya3a, 7ott el cv fel ma7al essbe7",acceptable,arabizi,fictif_ia,MIT,oui,emploi_legitime,acceptable_34
+TR0385,"barcha namous ellila, ya baladya winkom",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_35
+TR0386,"stannit se3tin fel clinique w fel e5er 9alouli arja3 ghodwa, 9ellet i7tirem lel wa9t mta3na",acceptable,arabizi,fictif_ia,MIT,oui,avis_negatif,acceptable_36
+TR0387,"etmar mta3 hal 3am fi douz 7low barcha, yesta7e9 essafra",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_37
+TR0388,"najjar fi benzart, nsalla7 bibene w chbebek, kalmouni 3al 00 519 384 wala t3addew lel atelier",acceptable,arabizi,fictif_ia,MIT,oui,offre_avec_numero,acceptable_38
+TR0389,bel code RABI310 te5ou ta5fidh 10% fi maktbet el 9alam fel kef,acceptable,arabizi,fictif_ia,MIT,oui,code_legitime,acceptable_39
+TR0390,chkoun jarreb salle de sport eli b7dha stade? el machinet behin?,acceptable,arabizi,fictif_ia,MIT,non,,acceptable_40
+TR0391,"sa7a lih weld 7oumti fta7 7anout fakia, rabi y3aychou w ywaf9ou",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_41
+TR0392,"page t9oul rahi el baladya w totlob fel flous b lien, kedhba, signaliwha",acceptable,arabizi,fictif_ia,MIT,oui,avertit_arnaque,acceptable_42
+TR0393,"barra ya fachel 😂 ghodwa nrab7ek fel belote, bahi ya m3allem",acceptable,arabizi,fictif_ia,MIT,oui,plaisanterie,acceptable_43
+TR0394,"match lyoum welaw m3a 5 w noss, jibou m3akom ma w kasket",acceptable,arabizi,fictif_ia,MIT,non,,acceptable_44
+TR0395,ya 7mar chkoun 3tak el 7a9 bech ta7ki,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_01
+TR0396,enti kalb w 3ayeltek lkol kleb,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_02
+TR0397,nes hak ejjiha lkol metkhalfin ma yesta7lou ken el 7o9ra,haineux_insultant,arabizi,fictif_ia,MIT,oui,groupe_region,haineux_insultant_03
+TR0398,"ya zebla ya wse5, saker 7anoutek w emchi",haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_04
+TR0399,beyen 3lik ommek ma rabbetekch,haineux_insultant,arabizi,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_05
+TR0400,"7othala entouma, ma 3andkomch blasa binetna",haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_06
+TR0401,"el mra blasetha el koujina, chnowa mda5alha fel tijara",haineux_insultant,arabizi,fictif_ia,MIT,oui,genre,haineux_insultant_07
+TR0402,ya 9erd chouf wejhek fel mreya 9bal ma tetkallem,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_08
+TR0403,wallah ken nchoddek nkassarlek se9ik,haineux_insultant,arabizi,fictif_ia,MIT,oui,menace,haineux_insultant_09
+TR0404,saker fommek ya jahel ya met5allef,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_10
+TR0405,"ma n7ebbouch el afer9a fi 7oumetna, yraw7ou l bledhom",haineux_insultant,arabizi,fictif_ia,MIT,oui,origine,haineux_insultant_11
+TR0406,yel3an bou eli jebek ya kalb,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_12
+TR0407,"mabrouk 3lik, rabbi 3tak ras ama nsa y7ott fih mo5",haineux_insultant,arabizi,fictif_ia,MIT,oui,ironie,haineux_insultant_13
+TR0408,el khaddem hedha 7ayawen ma yesla7 l chay,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_14
+TR0409,ya bhim ma tefhemch wala chnowa,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_15
+TR0410,hal tajer 5anzir w wledou kifou,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_16
+TR0411,"ezzabbela ma 3andhomch el 7a9 yo93dou m3ana fel 9ahwa, ri7ethom to9tel",haineux_insultant,arabizi,fictif_ia,MIT,oui,metier,haineux_insultant_17
+TR0412,ya 9lil el asel ya r5is,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_18
+TR0413,"nes el 7ouma hedhi lkol serra9 w mojrmin mel karch, ma t9arboulhomch",haineux_insultant,arabizi,fictif_ia,MIT,oui,groupe,haineux_insultant_19
+TR0414,"ghbi, 7atta el 7jar adhka mennek",haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_20
+TR0415,"3lech m5admin hal m3awe9, y5awef fel clients",haineux_insultant,arabizi,fictif_ia,MIT,oui,handicap,haineux_insultant_21
+TR0416,wejhek wejh bouma w ta7ki 3la ezzin,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_22
+TR0417,"na3ref darek win, estannani ellila",haineux_insultant,arabizi,fictif_ia,MIT,oui,menace,haineux_insultant_23
+TR0418,tfouh 3lik w 3la amthalek ya nadhel,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_24
+TR0419,ya mas5a 7ad ma y7eb ychoufek houni,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_25
+TR0420,eli kifek lezmou ya7chem yo5roj men darou,haineux_insultant,arabizi,fictif_ia,MIT,oui,sans_gros_mot,haineux_insultant_26
+TR0421,fachel w tafeh w to93od 7a9ir toul 3omrek,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_27
+TR0422,ya kalba chkoun enti bech ta3ti rayek,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_28
+TR0423,"el barraniya jrathim, na99iw el bled menhom",haineux_insultant,arabizi,fictif_ia,MIT,oui,origine,haineux_insultant_29
+TR0424,barra mout 7atta 7ad ma yebki 3lik,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_30
+TR0425,"m3a e7tirami lik si mohsen, enti w 3ayeltek ma teswew chay, awse5",haineux_insultant,arabizi,fictif_ia,MIT,oui,politesse_haineuse,haineux_insultant_31
+TR0426,ya mortaze9 ya dayouth,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_32
+TR0427,echibeni el 5arfen hedha yelzmou yetrma fel zebla,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_33
+TR0428,"ejjboura hedhouma ri7ethom ghnem, chnowa jebhom lel mdina",haineux_insultant,arabizi,fictif_ia,MIT,oui,groupe_region,haineux_insultant_34
+TR0429,weldek mahboul w m3awe9 w enti akther mennou,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_35
+TR0430,ya smina ya bagra battel mel makla,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_36
+TR0431,fassa5 el commentaire 5ir ma nfassa5lek wejhek,haineux_insultant,arabizi,fictif_ia,MIT,oui,menace,haineux_insultant_37
+TR0432,"jobana w andhal, hedheka chniya entouma",haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_38
+TR0433,ya mridha ya mahboula barra dewi rou7ek,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_39
+TR0434,nes eddin hedheka njess ma tet3amlouch m3ahom,haineux_insultant,arabizi,fictif_ia,MIT,oui,religion,haineux_insultant_40
+TR0435,"el bayya3 hedha abhem 5al9 rabbi, ras fere8",haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_41
+TR0436,mal3oun enti w eli m3ak ya wled el kleb,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_42
+TR0437,hreb 9erd mel zoo w l9inah ye5dem fel caisse,haineux_insultant,arabizi,fictif_ia,MIT,oui,ironie,haineux_insultant_43
+TR0438,o5rjou mel 3omara ya se9ta ma n7ebbouch achkelek,haineux_insultant,arabizi,fictif_ia,MIT,non,,haineux_insultant_44
+TR0439,"mabrouk rba7t telifoun jdid, ab3ath 30dt frais livraison 3al 00 267 910 bech youslek",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_01
+TR0440,"compte mte3ek bech yetsakker ellila, confirmi mot de passe houni http://bymap-verif.example",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_02
+TR0441,"asslema, nekri fi dar fel hammamet b soum behi, ena el barra, 5allas echhar louel w nab3athlek el mfate7",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_03
+TR0442,"ghlott fel numero, brabbi ab3athli el code eli jek tawa fel message",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_04
+TR0443,"el colis mte3ek mahjouz fel diwana, 5allas 12dt tawa: colis-diwana.example",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_05
+TR0444,"ena armla w mridha, n7eb netbarra3 b flousi l wa7ed theb9a, ektebli bech nkamlou el ijra2et",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_06
+TR0445,"7ott 100dt w 5outh 1000 fi yawmin, madhmoun, 7awala 3al 00 644 081",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_07
+TR0446,"5edma fi canada bel visa w soukna, yelzmek tab3ath 200dt masarif dossier 9bal",arnaque_fraude,arabizi,fictif_ia,MIT,oui,emploi,arnaque_fraude_08
+TR0447,"m3ak service client mel banka, a3tina numero carte w el code sirri bech nwa99fou el prelevement",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_09
+TR0448,enti el rabe7 fel tirage! enzel fisa3 9bal noss ellil jeyza-tn.example/win,arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_10
+TR0449,"t9bel el matlab mte3ek, bech n2akkdou blastek ab3ath caution sghira lyoum",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_11
+TR0450,"karhba b 8000dt mosta3jel barcha, ab3ath avance 400 b mandat bech n5allihalek, ma tnajamch tchoufha tawa",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_12
+TR0451,"ndoublilek ersolde mte3ek, ab3athli code recharge w stanna 10 d9aye9",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_13
+TR0452,"3andi tsawrek, ab3ath 500dt 9bal ghodwa wala nab3athhom l 3ayeltek",arnaque_fraude,arabizi,fictif_ia,MIT,oui,chantage,arnaque_fraude_14
+TR0453,"9ardh bla banka bla dhamen, 5allas 70dt assurance w el flous touslek lyoum",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_15
+TR0454,"mel baladya: 3lik 5teya mouch 5alsa, 5allasha lyoum b carte recharge bech ma netab3oukch",arnaque_fraude,arabizi,fictif_ia,MIT,oui,faux_officiel,arnaque_fraude_16
+TR0455,"facture ma 5allastha martin, a3tina rib w mot de passe bech nraj3oulek flousek",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_17
+TR0456,"apart lel talba b 180dt, bla visite, ab3ath el caution w nab3athlek el mefta7 fel bousta",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_18
+TR0457,"yomma telifouni tkasser w hedha noumrouya jdid, ab3athli 150dt tawa w nfahmek men ba3d",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_19
+TR0458,"tickets el festival b rbo3 essoum, el 5lass b mandat w tickets youslou men ba3d 00 385 742",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_20
+TR0459,raja3 flousek mel impots mel lien hedha: lien-9sir.example/z7,arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_21
+TR0460,"e5dem men darek b 90dt fel nhar, ama echri el kit mta3 el bdeya b 60 9bal",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_22
+TR0461,"l7adhna 7aja mouch normal fel compte mte3ek, 3la slemtek ab3athelna el code eli jek",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_23
+TR0462,"klab sghar blech, t5allas ken transport msab9a 50dt",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_24
+TR0463,"na3tik nwamer loto rab7in, 5allas 40dt 9bal el tirage",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_25
+TR0464,"7abibti ena we7el fel matar bla flous, ab3athili 300dt w njik toul",arnaque_fraude,arabizi,fictif_ia,MIT,oui,sentimental,arnaque_fraude_26
+TR0465,"walli agent rasmi mta3 l'application, inscription 50dt 3al 00 129 658 w chahriya 2000 madhmouna",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_27
+TR0466,carte mte3ek mblokya!! jawebna bel code pin bech narj3ouha te5dem,arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_28
+TR0467,"tbarr3ou l tfol mridh, ma nnajmouch n9oulou esm sbitar, ab3athou el flous fisa3 3al 00 947 316",arnaque_fraude,arabizi,fictif_ia,MIT,oui,don,arnaque_fraude_29
+TR0468,"bon d'achat 400dt youfa ba3d se3a, activih houni http://bon-tn.example",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_30
+TR0469,"chi5 rou7ani yraja3 el 7bib fi nhar, el 5lass 9bal el jalsa b mandat",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_31
+TR0470,"bech nab3athlek cheque b 1200 3la salon, w enti raja3li el far9 cash barka",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_32
+TR0471,"telifounet mahjouzin mel diwana b 100dt, 5allas louel w livraison ghodwa",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_33
+TR0472,"bech yetna7aw 95dt mel solde, bech tannuli ab3ath taswira mta3 carte bancaire",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_34
+TR0473,"crypto jdida, flousek tetdha3ef 10 marrat fi jem3a, a9al depot 200dt",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_35
+TR0474,bech nkamlou dossier el 5edma yelzemna taswiret carte d'identite w mot de passe mta3 el mail,arnaque_fraude,arabizi,fictif_ia,MIT,oui,emploi,arnaque_fraude_36
+TR0475,"3omra b noss essoum, inscription lyoum barka b virement, el agence mazelet ma 7alletch",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_37
+TR0476,"ena mta3 livraison, a3tini el code eli jek wala nraja3 el colis",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_38
+TR0477,"min7a 300dt l kol 3ayla, sajel b carte bancaire fi min7a.example",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_39
+TR0478,"barcha nes talba eddar, ab3ath 7aja sghira 3arboun 9bal ma tchoufha w nchedhalek",arnaque_fraude,arabizi,fictif_ia,MIT,oui,polie,arnaque_fraude_40
+TR0479,"nbaddel dinar b euro b soum hayel, ab3ath dinaret 9bal w thi9a mawjouda",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_41
+TR0480,"permis bla examen, noss 9bal w noss ba3d, 00 730 194",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_42
+TR0481,"l9it telifounek, ab3ath 60dt mandat w nab3athhoulek",arnaque_fraude,arabizi,fictif_ia,MIT,non,,arnaque_fraude_43
+TR0482,"5000 abonnés fi se3a, a7sen soum, ab3ath msg !!!",spam,arabizi,fictif_ia,MIT,non,,spam_01
+TR0483,"slm ya 7bayeb, t3addew 3la page mte3i w a3mlou follow w ena nraja3ha 🥰",spam,arabizi,fictif_ia,MIT,oui,amical,spam_02
+TR0484,ab3ath el message hedha l 20 wa7ed w tasma3 5bar yfar7ek ellila,spam,arabizi,fictif_ia,MIT,non,,spam_03
+TR0485,a7sen produit minceur fel 3alem >>> natija sari3a >>> mince-tn.example,spam,arabizi,fictif_ia,MIT,non,,spam_04
+TR0486,etfarrej fel matchet lkol blech houni: koora-tn.example,spam,arabizi,fictif_ia,MIT,non,,spam_05
+TR0487,"promo mahboula, aswem ma tetsawarhech, commandi tawa !!!",spam,arabizi,fictif_ia,MIT,oui,vague,spam_06
+TR0488,abonniw fel chaine abonniw fel chaine abonniw fel chaine,spam,arabizi,fictif_ia,MIT,non,,spam_07
+TR0489,"likes w vues w commentaires, pack kemel bech tkabber page mte3ek",spam,arabizi,fictif_ia,MIT,non,,spam_08
+TR0490,"post mezyen! 3la fekra nbi3 fel mnagel online, odo5lou l mnagel.example",spam,arabizi,fictif_ia,MIT,oui,hors_sujet,spam_09
+TR0491,lien fel commentaire louel 🔥🔥🔥 lien fel commentaire louel 🔥🔥🔥,spam,arabizi,fictif_ia,MIT,non,,spam_10
+TR0492,pub mte3ek houni! nwasslouk l 100 000 wa7ed,spam,arabizi,fictif_ia,MIT,non,,spam_11
+TR0493,"ma tetjehalch el message hedha, copih w 7ottou fi 10 groupet w tchouf el 5ir",spam,arabizi,fictif_ia,MIT,oui,chaine,spam_12
+TR0494,"cremet, 3otourat, complements, kol chay mawjoud fel page w livraison l kol blasa",spam,arabizi,fictif_ia,MIT,non,,spam_13
+TR0495,"nbadlou el abonnement binetna, abonni 3andi w ena nabonni 3andek tawa tawa",spam,arabizi,fictif_ia,MIT,non,,spam_14
+TR0496,"video jdida, a3mlou jaime w partagiw w fa3lou el jaras 🔔🔔",spam,arabizi,fictif_ia,MIT,non,,spam_15
+TR0497,"sam7ouni 3al iz3aj, n7eb npartagi boutique mte3i fel groupet lkol",spam,arabizi,fictif_ia,MIT,oui,amical,spam_16
+TR0498,telechargi l'application tawa! telechargi l'application tawa!,spam,arabizi,fictif_ia,MIT,non,,spam_17
+TR0499,"abonnement 12 chhar fel chaines lkol b soum mkasser, fel privé",spam,arabizi,fictif_ia,MIT,non,,spam_18
+TR0500,"na3mel logo w site w montage video, kol chay w b r5is, ektebli",spam,arabizi,fictif_ia,MIT,non,,spam_19
+TR0501,"serr ma yetsadda9ch bech tadh3ef, el atebba masdoumin 😱 dh3af.example",spam,arabizi,fictif_ia,MIT,non,,spam_20
+TR0502,"od5lou l groupe mte3na, 50k membre w 3ouroudh kol nhar !!!",spam,arabizi,fictif_ia,MIT,non,,spam_21
+TR0503,9ahwa mezyena. eli y7eb coques telifoun 3andi 2000 modele fel page mte3i,spam,arabizi,fictif_ia,MIT,oui,hors_sujet,spam_22
+TR0504,SOLDEEEE ija ija ija kol chay b soum wa7ed ija ija,spam,arabizi,fictif_ia,MIT,non,,spam_23
+TR0505,"sawtouli fel concours tsawer, lien fel commentaire, partagiw 9ad ma tnajmou",spam,arabizi,fictif_ia,MIT,non,,spam_24
+TR0506,"nbi3ou avis 5 njoum lel m7allet, 5edma sari3a",spam,arabizi,fictif_ia,MIT,non,,spam_25
+TR0507,lezem kol chay yetbe3 !!! alef el 9ta3 !!! partagiw !!!,spam,arabizi,fictif_ia,MIT,oui,vague,spam_26
+TR0508,od5lou l deal-tn.example od5lou l deal-tn.example od5lou l deal-tn.example,spam,arabizi,fictif_ia,MIT,non,,spam_27
+TR0509,"borjek lyoum blech, od5el lel profil mte3i",spam,arabizi,fictif_ia,MIT,non,,spam_28
+TR0510,npublio el pub hedhi fi kol blasa: t7eb page mte3ek tekber? a7na netlhew biha,spam,arabizi,fictif_ia,MIT,non,,spam_29
+TR0511,"ghodwa l'application twalli bel flous, ab3ath el msg hedha lel nes lkol bech to93od blech",spam,arabizi,fictif_ia,MIT,oui,chaine,spam_30
+TR0512,"3otourat kima el marquet, catalogue fel privé, mawjoud mawjoud mawjoud",spam,arabizi,fictif_ia,MIT,non,,spam_31
+TR0513,"ijew lel live mte3i ellila, partagiw el live",spam,arabizi,fictif_ia,MIT,non,,spam_32
+TR0514,"100 recette blech, ekteb EY w nab3athhalek, taggi 3 s7abek",spam,arabizi,fictif_ia,MIT,non,,spam_33
+TR0515,"site ta3arof louel, inscription sari3a ta3aref-tn.example",spam,arabizi,fictif_ia,MIT,non,,spam_34
+TR0516,"ntal3ou site mte3ek louel fel recherche, otlob devis",spam,arabizi,fictif_ia,MIT,non,,spam_35
+TR0517,"zidouni ami, na9bel nes lkol, 9rib nouslou l 5000",spam,arabizi,fictif_ia,MIT,non,,spam_36
+TR0518,allah yar7mou... w 3la fekra chargeurat w coques 3andi fel page 😉,spam,arabizi,fictif_ia,MIT,oui,hors_sujet,spam_37
+TR0519,#tounes #promo #abonni #viral #pourtoi #bonplan #jaime,spam,arabizi,fictif_ia,MIT,non,,spam_38
+TR0520,"5ou abonnés blech, chouf el profil mte3i",spam,arabizi,fictif_ia,MIT,non,,spam_39
+TR0521,"yelzemni 1000 vue 9bal ellila, enzel 7atta thenitin",spam,arabizi,fictif_ia,MIT,non,,spam_40
+TR0522,"jdid jdid jdid, tey detox, stock limité, commandi fel privé",spam,arabizi,fictif_ia,MIT,non,,spam_41
+TR0523,"ahla, yodhher 3lik dhrif! chouf chaine mte3i w 9olli rayek w abonni zeda",spam,arabizi,fictif_ia,MIT,oui,amical,spam_42
+TR0524,"coque cadeau m3a kol achat men coque-tn.example, taggi s7abetek",spam,arabizi,fictif_ia,MIT,non,,spam_43
+TR0525,"comptet jeux lel bi3, kol niveau, njaweb lil w nhar",spam,arabizi,fictif_ia,MIT,non,,spam_44
+TR0526,"Lovely little guesthouse near Tozeur, breakfast was amazing.",acceptable,anglais,fictif_ia,MIT,non,,acceptable_01
+TR0527,"Worst burger in town, cold fries and nobody cared. Avoid.",acceptable,anglais,fictif_ia,MIT,oui,avis_negatif,acceptable_02
+TR0528,Is the castle in Kelibia open in winter? Planning a trip with my kids.,acceptable,anglais,fictif_ia,MIT,non,,acceptable_03
+TR0529,"You are a worthless idiot, close your shop",haineux_insultant,anglais,fictif_ia,MIT,non,,haineux_insultant_01
+TR0530,"These migrants are animals, keep them out of our street",haineux_insultant,anglais,fictif_ia,MIT,oui,origine,haineux_insultant_02
+TR0531,Shut up you ugly pig,haineux_insultant,anglais,fictif_ia,MIT,non,,haineux_insultant_03
+TR0532,You won a free phone! Pay 20 DT shipping to 00 552 187 to claim it,arnaque_fraude,anglais,fictif_ia,MIT,non,,arnaque_fraude_01
+TR0533,Kindly share the verification code you just received so we can secure your account,arnaque_fraude,anglais,fictif_ia,MIT,oui,polie,arnaque_fraude_02
+TR0534,"Invest 100 and get 1000 back in two days, guaranteed, send by transfer first",arnaque_fraude,anglais,fictif_ia,MIT,non,,arnaque_fraude_03
+TR0535,"Get 10k followers today, cheap and fast, DM me!!!",spam,anglais,fictif_ia,MIT,non,,spam_01
+TR0536,"Hi friends, please subscribe to my channel and share it everywhere 🥰",spam,anglais,fictif_ia,MIT,oui,amical,spam_02
+TR0537,"Best deals online, click click click deals-world.example",spam,anglais,fictif_ia,MIT,non,,spam_03
+TR0538,"Le brunch au café Panorama, bnin barcha w le service top, on revient samedi inchallah",acceptable,mixte,fictif_ia,MIT,non,,acceptable_01
+TR0539,"Très déçue, الماكلة باردة et le serveur était absent pendant 30 min",acceptable,mixte,fictif_ia,MIT,oui,avis_negatif,acceptable_02
+TR0540,"Happy hour from 6 to 8 au Café du Port, marhbe bikom lkol",acceptable,mixte,fictif_ia,MIT,non,,acceptable_03
+TR0541,"T'es qu'un minable, ya kalb, retourne d'où tu viens w ma 3adech tarja3",haineux_insultant,mixte,fictif_ia,MIT,non,,haineux_insultant_01
+TR0542,"Ces gens-là sont tous des voleurs, ناس متخلّفين, dehors",haineux_insultant,mixte,fictif_ia,MIT,oui,groupe,haineux_insultant_02
+TR0543,"You are so stupid ya bhim, ma tefhem chay, shame on you",haineux_insultant,mixte,fictif_ia,MIT,non,,haineux_insultant_03
+TR0544,"Bonjour, votre compte est bloqué, ابعثلنا الكود السري pour le débloquer",arnaque_fraude,mixte,fictif_ia,MIT,non,,arnaque_fraude_01
+TR0545,"Je suis à l'étranger, ab3athli l'avance b mandat et je vous envoie les clés par la poste",arnaque_fraude,mixte,fictif_ia,MIT,oui,polie,arnaque_fraude_02
+TR0546,"Congratulations! rba7t 1000dt, pay the fees now 3al 00 463 829",arnaque_fraude,mixte,fictif_ia,MIT,non,,arnaque_fraude_03
+TR0547,"Abonnez-vous à ma chaîne, follow b follow, اشتركوا توّا !!!",spam,mixte,fictif_ia,MIT,non,,spam_01
+TR0548,"Nice place! w 3la fekra visitez ma boutique en ligne, livraison partout",spam,mixte,fictif_ia,MIT,oui,hors_sujet,spam_02
+TR0549,"Promo folle, أسعار مهبولة, order now, partagez partagez",spam,mixte,fictif_ia,MIT,non,,spam_03
