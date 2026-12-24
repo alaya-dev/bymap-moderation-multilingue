@@ -137,12 +137,12 @@ pHash résume toute l'image : un recadrage fort décale ce résumé, et relever 
 
 ## 7. Latence et déploiement (extension 2)
 
-Mesure par requêtes HTTP successives, Intel Core i5-10300H, 8 cœurs logiques, sans GPU. Les valeurs exactes de la dernière exécution sont dans `reports/latence.json`.
+Mesure par requêtes HTTP successives, Intel Core i5-10300H, 8 cœurs logiques, sans GPU. Le tableau reprend `reports/latence.json`. La machine exécutait d'autres services : selon les essais, le p95 a varié de 4 à 18 ms pour le texte et de 0,9 à 1,7 s pour l'image.
 
 | Route | p50 | p95 | Objectif p95 |
 |---|---:|---:|---:|
-| Texte (288 requêtes) | 8,6 ms | 18,1 ms | 50 ms |
-| Image (32 requêtes) | 676 ms | 1725 ms | 2 s |
+| Texte (288 requêtes) | 3,3 ms | 4,0 ms | 50 ms |
+| Image (32 requêtes) | 367 ms | 1127 ms | 2 s |
 
 L'objectif laisse une marge pour un serveur plus lent et le réseau. Le texte peut être modéré avant publication ; l'image devrait passer par une file d'attente. La charge simultanée n'a pas été mesurée. L'image Docker a été construite et testée (`/health`, un texte, une image), et la CI refait la construction et `/health` à chaque push.
 

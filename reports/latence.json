@@ -6,15 +6,15 @@
   },
   "texte": {
     "requetes": 288,
-    "p50_ms": 8.6,
-    "p95_ms": 18.1,
+    "p50_ms": 3.3,
+    "p95_ms": 4.0,
     "objectif_p95_ms": 50,
     "objectif_tenu": true
   },
   "image": {
     "requetes": 32,
-    "p50_ms": 675.7,
-    "p95_ms": 1725.3,
+    "p50_ms": 367.1,
+    "p95_ms": 1126.6,
     "objectif_p95_ms": 2000,
     "objectif_tenu": true
   }
