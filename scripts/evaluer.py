@@ -5,10 +5,10 @@ import json
 import matplotlib
 import numpy as np
 import pandas as pd
-from sklearn.metrics import confusion_matrix, f1_score, precision_recall_fscore_support
+from sklearn.metrics import confusion_matrix, precision_recall_fscore_support
 
 from moderation.cascade import Cascade
-from moderation.config import CLASSES, ECRITURES, GRAINE, RAPPORTS
+from moderation.config import CLASSES, DONNEES, ECRITURES, GRAINE, RAPPORTS
 from moderation.donnees import charger_jeu
 from moderation.modele import preparer
 from moderation.normalisation import normaliser
@@ -22,7 +22,12 @@ GROUPES = [*ECRITURES, "anglais", "mixte"]
 
 
 def f1(y, p) -> float:
-    return float(f1_score(y, p, labels=CLASSES, average="macro", zero_division=0))
+    """F1 macro sur les quatre classes. Écrit à la main car le bootstrap l'appelle des milliers de fois."""
+    valeurs = []
+    for c in CLASSES:
+        justes, total = ((y == c) & (p == c)).sum(), (y == c).sum() + (p == c).sum()
+        valeurs.append(2 * justes / total if total else 0.0)
+    return float(np.mean(valeurs))
 
 
 def taux_faux_positifs(y, p) -> float:
@@ -56,7 +61,7 @@ def resumer(y, p) -> dict:
 
 
 def par_classe(y, p) -> dict:
-    valeurs = precision_recall_fscore_support(y, p, labels=CLASSES, zero_division=0)
+    valeurs = precision_recall_fscore_support(y, p, labels=CLASSES, average=None, zero_division=0)
     return {
         c: {
             "precision": round(float(valeurs[0][i]), 4),
@@ -228,6 +233,32 @@ def evaluer() -> tuple[dict, pd.DataFrame]:
     return resultats, predictions
 
 
+def rediger_erreurs(predictions: pd.DataFrame) -> str:
+    """Joint l'analyse écrite à la main (cause, piste) aux prédictions du moment."""
+    fautes = predictions[predictions["etiquette"] != predictions["predit"]]
+    analyses = pd.read_csv(DONNEES / "analyse_erreurs.csv")
+    s = ["# Analyse des erreurs", "", "Fichier généré par `scripts/evaluer.py`.", ""]
+    s += [f"La cascade se trompe sur {len(fautes)} textes, dont "]
+    s[-1] += f"{(fautes['etape'] != 'revue_humaine').sum()} sans relecture humaine."
+    s += [""]
+    s += ["| Attendu | Prédit | Nombre |", "|---|---|---:|"]
+    compte = fautes.groupby(["etiquette", "predit"]).size().sort_values(ascending=False, kind="stable")
+    s += [f"| {a} | {b} | {n} |" for (a, b), n in compte.items()]
+    s += ["", "## Dix erreurs réelles", ""]
+    s += ["Les erreurs sans relecture d'abord. Les règles et le modèle n'ont pas été corrigés ensuite.", ""]
+    for n, a in enumerate(analyses.itertuples(), 1):
+        trouvees = fautes[fautes["id"] == a.id]
+        if trouvees.empty:
+            s += [f"### {n}. {a.id}", "", "Ce texte n'est plus une erreur : analyse à remplacer.", ""]
+            continue
+        f = trouvees.iloc[0]
+        s += [f"### {n}. {a.id} ({f['ecriture']})", "", f"> {f['texte']}", ""]
+        s += [f"- Attendu : `{f['etiquette']}` ; prédit : `{f['predit']}`"]
+        s += [f"- Étape : `{f['etape']}`, score {dec(f['score'])}"]
+        s += [f"- Cause probable : {a.cause}", f"- Piste : {a.piste}", ""]
+    return "\n".join(s)
+
+
 def main() -> None:
     resultats, predictions = evaluer()
     RAPPORTS.mkdir(exist_ok=True)
@@ -240,6 +271,7 @@ def main() -> None:
         predictions["predit"].to_numpy(),
         predictions["ecriture"].to_numpy(),
     )
+    (RAPPORTS / "erreurs.md").write_text(rediger_erreurs(predictions), encoding="utf-8")
     texte = rediger(resultats)
     (RAPPORTS / "resultats.md").write_text(texte, encoding="utf-8")
     print(texte)

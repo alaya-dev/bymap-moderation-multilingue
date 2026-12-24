@@ -3,6 +3,7 @@
 import re
 import sys
 
+import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 
@@ -33,13 +34,17 @@ def problemes_fictif(jeu: pd.DataFrame, nom: str) -> list[str]:
 
 
 def paires_proches(gauche: pd.DataFrame, droite: pd.DataFrame, meme_jeu: bool) -> list[tuple]:
+    """Paires au-dessus du seuil, ou à défaut la paire la plus proche."""
     a, b = gauche["texte"].map(normaliser), droite["texte"].map(normaliser)
     vecteurs = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5)).fit(pd.concat([a, b]))
     similarites = (vecteurs.transform(a) @ vecteurs.transform(b).T).toarray()
-    paires = []
-    for i in range(len(gauche)):
-        for j in range(i + 1 if meme_jeu else 0, len(droite)):
-            paires.append((float(similarites[i, j]), gauche["id"].iloc[i], droite["id"].iloc[j]))
+    if meme_jeu:
+        similarites = np.triu(similarites, k=1)  # chaque paire une fois, sans la diagonale
+    lignes, colonnes = np.nonzero(similarites >= min(SEUIL_QUASI_DOUBLON, similarites.max()))
+    paires = [
+        (float(similarites[i, j]), gauche["id"].iloc[i], droite["id"].iloc[j])
+        for i, j in zip(lignes, colonnes, strict=True)
+    ]
     return sorted(paires, reverse=True)
 
 

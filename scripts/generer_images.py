@@ -114,30 +114,35 @@ def dessiner_texte(genre: str, lignes: list[str]) -> Image.Image:
 def paysage(numero: int, taille=(640, 480)) -> Image.Image:
     """Scène fictive : ciel, relief, bâtiments et grain. Chaque numéro donne une composition différente."""
     g = np.random.default_rng(GRAINE * 1000 + numero)
-    l, h = taille
+    larg_im, haut_im = taille
     haut, bas = g.integers(60, 255, 3), g.integers(60, 255, 3)
-    rampe = np.linspace(0, 1, h)[:, None, None]
-    fond = np.broadcast_to(haut * (1 - rampe) + bas * rampe, (h, l, 3))
+    rampe = np.linspace(0, 1, haut_im)[:, None, None]
+    fond = np.broadcast_to(haut * (1 - rampe) + bas * rampe, (haut_im, larg_im, 3))
     image = Image.fromarray(fond.astype("uint8"))
     d = ImageDraw.Draw(image)
-    x, r = int(g.integers(40, l - 40)), int(g.integers(20, 60))
+    x, r = int(g.integers(40, larg_im - 40)), int(g.integers(20, 60))
     d.ellipse(
         (x - r, 60 - r // 2, x + r, 60 + 3 * r // 2), fill=tuple(int(v) for v in g.integers(150, 255, 3))
     )
     base = g.integers(200, 330)
     relief = [
-        (i, int(base + 60 * np.sin(i / g.uniform(50, 160)) + g.normal(0, 12))) for i in range(0, l + 40, 40)
+        (i, int(base + 60 * np.sin(i / g.uniform(50, 160)) + g.normal(0, 12)))
+        for i in range(0, larg_im + 40, 40)
     ]
-    d.polygon([(0, h), *relief, (l, h)], fill=tuple(int(v) for v in g.integers(20, 200, 3)))
+    d.polygon([(0, haut_im), *relief, (larg_im, haut_im)], fill=tuple(int(v) for v in g.integers(20, 200, 3)))
     for _ in range(int(g.integers(4, 10))):
-        x, larg, haut_bat = int(g.integers(0, l - 60)), int(g.integers(40, 150)), int(g.integers(60, 260))
+        x, larg, haut_bat = (
+            int(g.integers(0, larg_im - 60)),
+            int(g.integers(40, 150)),
+            int(g.integers(60, 260)),
+        )
         couleur = tuple(int(v) for v in g.integers(20, 240, 3))
-        d.rectangle((x, h - haut_bat, x + larg, h), fill=couleur)
-        for fy in range(h - haut_bat + 12, h - 15, 34):
+        d.rectangle((x, haut_im - haut_bat, x + larg, haut_im), fill=couleur)
+        for fy in range(haut_im - haut_bat + 12, haut_im - 15, 34):
             for fx in range(x + 8, x + larg - 14, 26):
                 if g.random() < 0.6:
                     d.rectangle((fx, fy, fx + 10, fy + 15), fill=(250, 235, 170))
-    grain = g.normal(0, 8, (h, l, 3))
+    grain = g.normal(0, 8, (haut_im, larg_im, 3))
     return Image.fromarray(np.clip(np.asarray(image, dtype=float) + grain, 0, 255).astype("uint8"))
 
 
