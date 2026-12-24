@@ -1,0 +1,22 @@
+{
+  "source": "https://raw.githubusercontent.com/iCompass-ai/TUNIZI/b869191b7dceb908107bfa7d85f98e058fbcb13b/TUNIZI_V1.txt",
+  "licence": "MIT",
+  "positifs_disponibles": 4427,
+  "echantillon": 1000,
+  "predictions": {
+    "acceptable": 442,
+    "haineux_insultant": 501,
+    "arnaque_fraude": 10,
+    "spam": 47
+  },
+  "decisions_auto": {
+    "acceptable": 103,
+    "haineux_insultant": 149,
+    "arnaque_fraude": 2,
+    "spam": 13
+  },
+  "revue_humaine": 733,
+  "bloques_sans_relecture": 164,
+  "taux_bloques_sans_relecture": 0.164,
+  "taux_predits_non_acceptables": 0.558
+}

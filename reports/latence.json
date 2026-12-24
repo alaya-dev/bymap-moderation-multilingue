@@ -1,0 +1,21 @@
+{
+  "machine": {
+    "processeur": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+    "coeurs_logiques": 8,
+    "python": "3.12.3"
+  },
+  "texte": {
+    "requetes": 288,
+    "p50_ms": 5.0,
+    "p95_ms": 6.2,
+    "objectif_p95_ms": 50,
+    "objectif_tenu": true
+  },
+  "image": {
+    "requetes": 32,
+    "p50_ms": 479.6,
+    "p95_ms": 1269.7,
+    "objectif_p95_ms": 2000,
+    "objectif_tenu": true
+  }
+}

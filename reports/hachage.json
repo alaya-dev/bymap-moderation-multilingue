@@ -1,0 +1,175 @@
+{
+  "seuil": 10,
+  "originaux": 16,
+  "par_variante": {
+    "JPEG qualité 30": {
+      "mediane": 0.0,
+      "max": 2,
+      "retrouvees": 16,
+      "total": 16
+    },
+    "JPEG qualité 10": {
+      "mediane": 2.0,
+      "max": 4,
+      "retrouvees": 16,
+      "total": 16
+    },
+    "Taille 50 %": {
+      "mediane": 0.0,
+      "max": 2,
+      "retrouvees": 16,
+      "total": 16
+    },
+    "Taille 20 %": {
+      "mediane": 0.0,
+      "max": 2,
+      "retrouvees": 16,
+      "total": 16
+    },
+    "Recadrage 5 %": {
+      "mediane": 4.0,
+      "max": 10,
+      "retrouvees": 16,
+      "total": 16
+    },
+    "Recadrage 10 %": {
+      "mediane": 10.0,
+      "max": 18,
+      "retrouvees": 11,
+      "total": 16
+    },
+    "Recadrage 20 %": {
+      "mediane": 20.0,
+      "max": 28,
+      "retrouvees": 1,
+      "total": 16
+    },
+    "Recadrage 35 %": {
+      "mediane": 28.0,
+      "max": 38,
+      "retrouvees": 0,
+      "total": 16
+    },
+    "Taille 50 % + JPEG 30 + recadrage 5 %": {
+      "mediane": 4.0,
+      "max": 10,
+      "retrouvees": 16,
+      "total": 16
+    }
+  },
+  "paires_differentes": {
+    "total": 117,
+    "min": 14,
+    "mediane": 32.0,
+    "fausses_alertes": 0
+  },
+  "paires_meme_gabarit": {
+    "affiche_0 / affiche_1": 10,
+    "affiche_0 / affiche_2": 6,
+    "affiche_1 / affiche_2": 6
+  },
+  "seuils": [
+    {
+      "seuil": 0,
+      "copies_retrouvees": 0.3264,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 0
+    },
+    {
+      "seuil": 2,
+      "copies_retrouvees": 0.4583,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 0
+    },
+    {
+      "seuil": 4,
+      "copies_retrouvees": 0.5833,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 0
+    },
+    {
+      "seuil": 6,
+      "copies_retrouvees": 0.6458,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 2
+    },
+    {
+      "seuil": 8,
+      "copies_retrouvees": 0.6736,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 2
+    },
+    {
+      "seuil": 10,
+      "copies_retrouvees": 0.75,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 12,
+      "copies_retrouvees": 0.7569,
+      "fausses_alertes": 0.0,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 14,
+      "copies_retrouvees": 0.7847,
+      "fausses_alertes": 0.0085,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 16,
+      "copies_retrouvees": 0.7917,
+      "fausses_alertes": 0.0085,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 18,
+      "copies_retrouvees": 0.8264,
+      "fausses_alertes": 0.0085,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 20,
+      "copies_retrouvees": 0.8403,
+      "fausses_alertes": 0.0171,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 22,
+      "copies_retrouvees": 0.875,
+      "fausses_alertes": 0.0598,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 24,
+      "copies_retrouvees": 0.9097,
+      "fausses_alertes": 0.094,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 26,
+      "copies_retrouvees": 0.9236,
+      "fausses_alertes": 0.1453,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 28,
+      "copies_retrouvees": 0.9514,
+      "fausses_alertes": 0.2906,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 30,
+      "copies_retrouvees": 0.9514,
+      "fausses_alertes": 0.4444,
+      "fausses_alertes_meme_gabarit": 3
+    },
+    {
+      "seuil": 32,
+      "copies_retrouvees": 0.9653,
+      "fausses_alertes": 0.6667,
+      "fausses_alertes_meme_gabarit": 3
+    }
+  ]
+}

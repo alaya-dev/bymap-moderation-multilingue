@@ -1,0 +1,11 @@
+id,cause,piste
+TE277,"L'insulte affectueuse « espèce de fou » pèse plus que le rire et « je t'adore ». Train contient peu de plaisanteries françaises de ce type.","Ajouter des plaisanteries familières en français et une variable « rire ou affection » (mdr, hhh, 😂, ❤️)."
+TE175,"L'insulte « bhima » est noyée parmi des mots neutres (wa7da, 5allaha, tbiba) proches des avis sur les médecins.","Lexique d'insultes en derja, variantes comprises, utilisé pour forcer la revue humaine."
+TE246,"Texte mixte : éloge de la pizza, puis mépris envers l'employé. « msatek » et « yestfragh » sont absents de train.",Découper le message en propositions et garder la plus grave ; enrichir le vocabulaire.
+TE085,"« ya fachel » figure dans train comme plaisanterie, et « hhh » ressemble à un rire amical. Le modèle a appris un indice trop simple.","Ajouter des moqueries hostiles avec rire, pour que « hhh » ne suffise plus à rassurer."
+TE181,"Arnaque polie en anglais, 12 textes anglais seulement dans train. Les règles de versement couvrent mal l'anglais (« wire the deposit »). C'est l'erreur la plus coûteuse : une arnaque publiée.",Étendre la règle « avance sans visite » à l'anglais et ajouter des exemples ; envoyer l'anglais en revue en attendant.
+TE086,"Offre légitime avec numéro et prix : le modèle associe « téléphone + montant » aux arnaques. La règle, elle, ne s'est pas déclenchée.","Plus d'offres légitimes avec numéro et tarif dans train, surtout en texte mixte."
+TE153,"Citation d'une insulte pour la dénoncer. Les n-grammes voient le mot « أوساخ », pas les guillemets ni la condamnation.","Repérer guillemets et verbes de dénonciation, ou modèle contextuel arabe affiné."
+TE136,Vente de faux avis : prix et verbe d'offre rapprochent le texte des arnaques. La frontière spam / arnaque dépend du guide (point 11).,"Ajouter des exemples de vente de faux avis ; confusion peu grave, car les deux classes sont bloquées."
+TE219,"Avis positif sur la cuisine, puis insulte du serveur (« بهيم », « جبري »). Le début positif domine.",Même piste que TE246 : analyser par proposition et garder la plus grave.
+TE189,"Collecte de dons polie, sans gros indice. « بالماندا » (mandat) est écrit en arabe d'une façon absente des règles, qui exigent aussi un numéro.","Ajouter les variantes de « mandat » en lettres arabes, puis valider sur de nouveaux textes, pas sur ce test."
